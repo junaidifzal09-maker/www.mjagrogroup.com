@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c4937">
-  <meta name="description" content="Find a little inspiration for your next South Asian meal. Discover TAVAAZO recipes, spice blends and kitchen favourites.">
+  <meta name="description" content="Explore 20 South Asian recipes from TAVAAZO, including chicken curry, tandoori chicken, biryani, beef nihari and mango lassi.">
   <title>Recipes for every table — TAVAAZO</title>
   <link rel="icon" href="assets/tavaazo-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -41,15 +41,16 @@
     <section class="recipes section-wrap" id="recipes">
       <div class="section-heading">
         <div><p class="eyebrow">A GOOD PLACE TO START</p><h2>Recipes with a story<br>worth <em>sharing.</em></h2></div>
-        <p class="section-blurb">A handful of much-loved dishes, with the TAVAAZO blend that brings each one to life.</p>
+        <p class="section-blurb">Explore 20 South Asian classics and fusion recipes, each paired with a TAVAAZO blend.</p>
       </div>
       <div class="recipe-tools">
         <div class="filters" role="group" aria-label="Filter recipes">
-          <button class="filter active" data-filter="all" aria-pressed="true">All recipes <span class="filter-count" data-count-for="all">10</span></button>
+          <button class="filter active" data-filter="all" aria-pressed="true">All recipes <span class="filter-count" data-count-for="all">20</span></button>
           <button class="filter" data-filter="rice" aria-pressed="false">Rice &amp; biryani <span class="filter-count" data-count-for="rice">4</span></button>
-          <button class="filter" data-filter="curries" aria-pressed="false">Curries &amp; karahi <span class="filter-count" data-count-for="curries">4</span></button>
-          <button class="filter" data-filter="grill" aria-pressed="false">Grill &amp; BBQ <span class="filter-count" data-count-for="grill">1</span></button>
-          <button class="filter" data-filter="small-plates" aria-pressed="false">Small plates <span class="filter-count" data-count-for="small-plates">1</span></button>
+          <button class="filter" data-filter="curries" aria-pressed="false">Curries &amp; karahi <span class="filter-count" data-count-for="curries">7</span></button>
+          <button class="filter" data-filter="grill" aria-pressed="false">Grill &amp; BBQ <span class="filter-count" data-count-for="grill">3</span></button>
+          <button class="filter" data-filter="small-plates" aria-pressed="false">Small plates <span class="filter-count" data-count-for="small-plates">4</span></button>
+          <button class="filter" data-filter="brunch-drinks" aria-pressed="false">Brunch &amp; drinks <span class="filter-count" data-count-for="brunch-drinks">2</span></button>
         </div>
         <div class="search-controls">
           <label class="search-box"><span class="sr-only">Search recipes by dish, ingredient, spice or category</span><span aria-hidden="true">⌕</span><input id="recipe-search" type="search" placeholder="Dish, ingredient, spice…" autocomplete="off" aria-controls="recipe-grid"></label>
@@ -57,7 +58,7 @@
           <label class="sort-control" for="recipe-sort"><span>Sort</span><select id="recipe-sort" aria-controls="recipe-grid"><option value="featured">Featured</option><option value="prep-asc">Prep: shortest</option><option value="prep-desc">Prep: longest</option><option value="total-asc">Prep + cook: shortest</option><option value="total-desc">Prep + cook: longest</option><option value="name-asc">Name: A–Z</option></select></label>
         </div>
       </div>
-      <div class="recipe-results"><p id="recipe-status" role="status" aria-live="polite">Showing 10 of 10 recipes</p><button id="clear-filters" class="clear-filters" type="button" hidden>Clear filters</button></div>
+      <div class="recipe-results"><p id="recipe-status" role="status" aria-live="polite">Showing 20 of 20 recipes</p><button id="clear-filters" class="clear-filters" type="button" hidden>Clear filters</button></div>
       <div class="recipe-grid" id="recipe-grid">
         <article class="recipe-card" data-category="rice" data-search="pakistani chicken biryani rice family masala">
           <a class="recipe-photo" href="https://www.mjagrogroup.com/recipes/chicken-biryani/" aria-label="Explore Pakistani chicken biryani"><img src="assets/chicken-biryani.webp" alt="Pakistani chicken biryani, ready for the table" loading="lazy"></a>
@@ -118,6 +119,66 @@
           <div class="recipe-meta"><span>CURRIES &amp; KARAHI</span><span>CREAMY &amp; MILD</span></div>
           <h3>White karahi</h3><p>A pale, peppery yoghurt-and-cream karahi finished with green chilli and ginger.</p>
           <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="white-karahi">Cook step by step</button><span class="blend-tag">With Karahi Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="curries" data-search="pakistani chicken curry recipe easy home style weeknight masala">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="chicken-curry" aria-label="Open Classic chicken curry recipe"><img src="assets/chicken-curry.webp" alt="Bone-in chicken in a golden onion and tomato gravy" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>CURRIES &amp; KARAHI</span></div>
+          <h3>Classic chicken curry</h3><p>Pakistani home-style chicken curry with onions, tomatoes and fresh coriander.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="chicken-curry">Cook step by step</button><span class="blend-tag">With Chicken Curry Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="grill" data-search="tandoori chicken recipe oven roasted barbecue bbq yogurt marinade">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="tandoori-chicken" aria-label="Open Tandoori chicken recipe"><img src="assets/tandoori-chicken.webp" alt="Charred tandoori chicken pieces with onion and lime" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>GRILL &amp; BBQ</span></div>
+          <h3>Tandoori chicken</h3><p>Yoghurt-marinated chicken roasted and finished under the grill for a smoky char.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="tandoori-chicken">Cook step by step</button><span class="blend-tag">With Tandoori Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="brunch-drinks" data-search="mango lassi recipe yoghurt yogurt smoothie drink alphonso chaat masala">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="mango-lassi" aria-label="Open Mango lassi with chaat masala recipe"><img src="assets/mango-lassi.webp" alt="Golden mango lassi with a light dusting of spice" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>BRUNCH &amp; DRINKS</span></div>
+          <h3>Mango lassi with chaat masala</h3><p>Cold mango and yoghurt blended with a pinch of chaat masala for a tangy finish.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="mango-lassi">Cook step by step</button><span class="blend-tag">With Chaat Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="grill" data-search="seekh kabab recipe seekh kebab pakistani lamb mince barbecue skewers">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="seekh-kabab" aria-label="Open Seekh kabab recipe"><img src="assets/seekh-kabab.webp" alt="Grilled seekh kabab skewers with onion and herbs" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>GRILL &amp; BBQ</span></div>
+          <h3>Seekh kabab</h3><p>Lamb mince and fresh herbs shaped around skewers, chilled and grilled over high heat.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="seekh-kabab">Cook step by step</button><span class="blend-tag">With Qeema Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="curries" data-search="beef nihari recipe pakistani nalli nali gosht beef shank slow cooked stew">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="beef-nihari" aria-label="Open Beef nihari recipe"><img src="assets/beef-nihari.webp" alt="Slow-cooked beef nihari in a spiced gravy" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>CURRIES &amp; KARAHI</span></div>
+          <h3>Beef nihari</h3><p>Slow-simmered beef shin in a velvety spiced gravy, finished with ginger and green chilli.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="beef-nihari">Cook step by step</button><span class="blend-tag">With Nihari Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="curries" data-search="qeema recipe keema kheema minced meat curry pakistani ground lamb beef mince">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="classic-qeema" aria-label="Open Classic qeema (keema) recipe"><img src="assets/classic-qeema.webp" alt="Pakistani qeema with fresh coriander and green chillies" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>CURRIES &amp; KARAHI</span></div>
+          <h3>Classic qeema (keema)</h3><p>A Pakistani mince curry with browned onions, tomatoes and warming spices.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="classic-qeema">Cook step by step</button><span class="blend-tag">With Qeema Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="small-plates" data-search="aloo chaat recipe alu chat crispy potato indian pakistani street food snack">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="aloo-chaat" aria-label="Open Aloo chaat recipe"><img src="assets/aloo-chaat.webp" alt="Crispy aloo chaat with chutneys, herbs and sev" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>SMALL PLATES</span></div>
+          <h3>Aloo chaat</h3><p>Crisp potatoes tossed in chaat masala and topped with chutneys, yoghurt and sev.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="aloo-chaat">Cook step by step</button><span class="blend-tag">With Chaat Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="brunch-drinks" data-search="shakshuka recipe shakshouka eggs tomato brunch breakfast spicy">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="masala-shakshuka" aria-label="Open Masala shakshuka recipe"><img src="assets/masala-shakshuka.webp" alt="Shakshuka eggs in tomato sauce with herbs" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>BRUNCH &amp; DRINKS</span></div>
+          <h3>Masala shakshuka</h3><p>Eggs set in a karahi-spiced tomato sauce with feta, coriander and green chilli.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="masala-shakshuka">Cook step by step</button><span class="blend-tag">With Karahi Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="small-plates" data-search="tandoori chicken pizza recipe homemade desi pizza mozzarella tikka">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="tandoori-chicken-pizza" aria-label="Open Tandoori chicken pizza recipe"><img src="assets/tandoori-chicken-pizza.webp" alt="Tandoori chicken pizza with red onion and mozzarella" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>SMALL PLATES</span></div>
+          <h3>Tandoori chicken pizza</h3><p>Charred tandoori chicken, mozzarella and red onion on a crisp base with mango chutney.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="tandoori-chicken-pizza">Cook step by step</button><span class="blend-tag">With Tandoori Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="small-plates" data-search="samosa spring roll recipe samosa rolls meat mince keema ramadan snack">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="samosa-spring-rolls" aria-label="Open Samosa spring rolls recipe"><img src="assets/samosa-spring-rolls.webp" alt="Golden spring rolls with a spiced mince and potato filling" loading="lazy" decoding="async"></button>
+          <div class="recipe-meta"><span>SMALL PLATES</span></div>
+          <h3>Samosa spring rolls</h3><p>Crisp spring-roll wrappers filled with spiced mince, potato and fresh coriander.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="samosa-spring-rolls">Cook step by step</button><span class="blend-tag">With Qeema Masala</span></div>
         </article>
       </div>
       <div id="empty-state" class="empty-state" hidden><span>✳</span><p>No dishes match that search just yet.</p><button id="reset-search">Show every recipe</button></div>

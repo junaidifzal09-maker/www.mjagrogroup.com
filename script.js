@@ -283,6 +283,277 @@ const recipes = {
       'Stir in cream and cook uncovered for 5 minutes until sauce coats the meat.',
       'Garnish with remaining julienned ginger and serve immediately.'
     ]
+  },
+  "chicken-curry": {
+    title: "Classic chicken curry", category: "CURRIES & KARAHI",
+    subtitle: "Pakistani home-style chicken curry with onions, tomatoes and fresh coriander.",
+    image: "assets/chicken-curry.webp", imageAlt: "Bone-in chicken in a golden onion and tomato gravy",
+    prep: "15 min", cook: "About 1 hr", serves: "4",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "800g bone-in chicken, curry cut",
+      "2 medium onions, finely diced",
+      "3 medium tomatoes, chopped",
+      "2½ tbsp TAVAAZO Chicken Curry Masala",
+      "3 tbsp oil",
+      "1 tbsp ginger-garlic paste",
+      "1 tsp red chilli powder",
+      "½ tsp turmeric",
+      "Salt",
+      "Fresh coriander to garnish"
+    ],
+    steps: [
+      "Heat the oil and brown the diced onions over medium heat for about 15 minutes. Stir in the ginger-garlic paste and cook for 2 minutes.",
+      "Add the curry masala, red chilli and turmeric. Stir for 1 minute.",
+      "Add the tomatoes and cook for about 10 minutes, until they break down.",
+      "Turn up the heat and sear the chicken for 5 minutes. Pour in 200 ml water.",
+      "Cover and simmer over medium-low heat for about 25 minutes, until the chicken is cooked through and the gravy thickens.",
+      "Season to taste and finish with fresh coriander."
+    ]
+  },
+  "tandoori-chicken": {
+    title: "Tandoori chicken", category: "GRILL & BBQ",
+    subtitle: "Yoghurt-marinated chicken roasted and finished under the grill for a smoky char.",
+    image: "assets/tandoori-chicken.webp", imageAlt: "Charred tandoori chicken pieces with onion and lime",
+    prep: "15 min + 4 hr marinating", cook: "35 min", serves: "4",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "1 whole chicken, cut into 8 pieces (score meat deeply)",
+      "3 tbsp TAVAAZO Tandoori Masala",
+      "200g thick yoghurt",
+      "1 tbsp ginger-garlic paste",
+      "2 tbsp oil",
+      "Juice of 1 lemon",
+      "Salt to taste",
+      "Sliced red onion",
+      "Lemon wedges",
+      "Fresh coriander",
+      "Mint chutney"
+    ],
+    steps: [
+      "Score each chicken piece two or three times so the marinade reaches the meat.",
+      "Mix the yoghurt, tandoori masala, ginger-garlic paste, oil, lemon juice and salt into a smooth marinade.",
+      "Rub the marinade into the chicken and the cuts. Cover and refrigerate for at least 4 hours or overnight.",
+      "Heat the oven to 220°C, or 200°C fan. Place a rack over a foil-lined roasting tray.",
+      "Roast the chicken on the rack for 25 minutes. Finish under the grill for 8–10 minutes until cooked through and lightly charred.",
+      "Rest for 5 minutes. Serve with sliced onion, lemon, fresh coriander and mint chutney."
+    ]
+  },
+  "mango-lassi": {
+    title: "Mango lassi with chaat masala", category: "BRUNCH & DRINKS",
+    subtitle: "Cold mango and yoghurt blended with a pinch of chaat masala for a tangy finish.",
+    image: "assets/mango-lassi.webp", imageAlt: "Golden mango lassi with a light dusting of spice",
+    prep: "5 min", cook: "0 min", serves: "2",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "200g ripe mango pulp (fresh or tinned)",
+      "300g natural yoghurt",
+      "150ml cold milk",
+      "2 tbsp sugar or honey",
+      "¼ tsp TAVAAZO Chaat Masala (plus extra for garnish)",
+      "Ice cubes"
+    ],
+    steps: [
+      "Blend the chilled mango pulp, yoghurt, milk, sweetener, chaat masala and ice until smooth.",
+      "Taste and adjust the sweetness.",
+      "Pour into tall glasses and finish each with a pinch of chaat masala."
+    ]
+  },
+  "seekh-kabab": {
+    title: "Seekh kabab", category: "GRILL & BBQ",
+    subtitle: "Lamb mince and fresh herbs shaped around skewers, chilled and grilled over high heat.",
+    image: "assets/seekh-kabab.webp", imageAlt: "Grilled seekh kabab skewers with onion and herbs",
+    prep: "20 min + 1 hr chilling", cook: "15 min", serves: "4",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "500g lamb mince (not too lean — 15-20% fat ideal)",
+      "2 tbsp TAVAAZO Qeema Masala",
+      "1 tbsp ginger-garlic paste",
+      "1 small onion, very finely grated",
+      "2 green chillies, finely minced",
+      "Handful fresh coriander, finely chopped",
+      "½ tsp red chilli powder",
+      "Salt to taste"
+    ],
+    steps: [
+      "Squeeze excess moisture from the grated onion. Mix it with the lamb, qeema masala, ginger-garlic paste, chillies, coriander and salt for 3–4 minutes, until the mixture holds together.",
+      "Cover and refrigerate for at least 1 hour.",
+      "Wet your hands and press about 80 g of the mixture firmly around each flat skewer.",
+      "Grill over high heat for 12–15 minutes, turning every 3–4 minutes, until charred and cooked through."
+    ]
+  },
+  "beef-nihari": {
+    title: "Beef nihari", category: "CURRIES & KARAHI",
+    subtitle: "Slow-simmered beef shin in a velvety spiced gravy, finished with ginger and green chilli.",
+    image: "assets/beef-nihari.webp", imageAlt: "Slow-cooked beef nihari in a spiced gravy",
+    prep: "20 min", cook: "6–8 hrs", serves: "6",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "1kg beef shin (nali gosht) or shank, bone-in",
+      "3 tbsp TAVAAZO Nihari Masala",
+      "4 tbsp oil or ghee",
+      "2 large onions, thinly sliced",
+      "1 tbsp ginger-garlic paste",
+      "1 tsp red chilli powder",
+      "½ tsp turmeric",
+      "Salt",
+      "1.5 litres water",
+      "3 tbsp whole wheat flour (atta), mixed with 4 tbsp water into a smooth slurry",
+      "Fresh ginger julienned",
+      "Lemon wedges",
+      "Fresh coriander",
+      "2-4 green chillies, slit",
+      "1 tsp TAVAAZO Nihari Masala for finishing"
+    ],
+    steps: [
+      "Fry the sliced onions in the oil or ghee in a heavy pot until deep golden. Set half aside for the finish.",
+      "Stir the ginger-garlic paste into the remaining onions and cook for 2 minutes.",
+      "Add the 3 tbsp nihari masala, chilli powder and turmeric and stir for 1 minute.",
+      "Add the beef shin and sear over high heat for about 5 minutes, turning occasionally.",
+      "Pour in the water and bring to a boil. Reduce to a very low simmer, partly cover and cook for 5–6 hours, skimming occasionally, until the meat is very tender.",
+      "Gradually whisk in the flour slurry. Simmer uncovered for about 20 minutes to thicken the gravy.",
+      "Add the reserved onions, ginger, green chillies and remaining 1 tsp nihari masala. Adjust salt and serve with coriander and lemon."
+    ]
+  },
+  "classic-qeema": {
+    title: "Classic qeema (keema)", category: "CURRIES & KARAHI",
+    subtitle: "A Pakistani mince curry with browned onions, tomatoes and warming spices.",
+    image: "assets/classic-qeema.webp", imageAlt: "Pakistani qeema with fresh coriander and green chillies",
+    prep: "10 min", cook: "30 min", serves: "4",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "500g lamb or beef mince",
+      "2 medium onions, finely diced",
+      "2 tbsp TAVAAZO Qeema Masala",
+      "3 tbsp oil",
+      "1 tsp ginger-garlic paste",
+      "2 medium tomatoes, finely chopped",
+      "1 tsp red chilli powder",
+      "½ tsp turmeric",
+      "Salt to taste",
+      "Fresh coriander and green chillies to garnish"
+    ],
+    steps: [
+      "Heat the oil over medium-high heat and cook the onions until golden, about 12 minutes.",
+      "Stir in the ginger-garlic paste for 1 minute.",
+      "Add the qeema masala, chilli powder and turmeric and stir for 30 seconds.",
+      "Add the mince and break it up as it cooks. Brown it over high heat for about 8 minutes, allowing excess liquid to evaporate.",
+      "Add the tomatoes and cook for about 8 minutes, until soft and the mince is cooked through.",
+      "Adjust the salt and garnish with coriander and green chillies."
+    ]
+  },
+  "aloo-chaat": {
+    title: "Aloo chaat", category: "SMALL PLATES",
+    subtitle: "Crisp potatoes tossed in chaat masala and topped with chutneys, yoghurt and sev.",
+    image: "assets/aloo-chaat.webp", imageAlt: "Crispy aloo chaat with chutneys, herbs and sev",
+    prep: "15 min", cook: "20 min", serves: "4",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "4 medium potatoes, boiled and cubed",
+      "1½ tsp TAVAAZO Chaat Masala (plus more to taste)",
+      "3 tbsp oil for shallow frying",
+      "1 tsp red chilli powder",
+      "2 tbsp tamarind chutney",
+      "2 tbsp mint-coriander chutney",
+      "2 tbsp yoghurt, whisked",
+      "Sev (thin chickpea noodles) for garnish",
+      "Pomegranate seeds (optional)",
+      "Fresh coriander"
+    ],
+    steps: [
+      "Heat the oil in a pan over high heat. Fry the boiled potato cubes in one layer, turning to crisp all sides.",
+      "Take the potatoes off the heat and toss with chaat masala and chilli powder while hot.",
+      "Plate the potatoes and drizzle with the tamarind and mint-coriander chutneys.",
+      "Spoon over whisked yoghurt and top with sev, coriander and optional pomegranate.",
+      "Finish with a little more chaat masala to taste and serve immediately."
+    ]
+  },
+  "masala-shakshuka": {
+    title: "Masala shakshuka", category: "BRUNCH & DRINKS",
+    subtitle: "Eggs set in a karahi-spiced tomato sauce with feta, coriander and green chilli.",
+    image: "assets/masala-shakshuka.webp", imageAlt: "Shakshuka eggs in tomato sauce with herbs",
+    prep: "10 min", cook: "25 min", serves: "4",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "400g tinned crushed tomatoes",
+      "2 medium onions, finely diced",
+      "3 garlic cloves, minced",
+      "2 tbsp TAVAAZO Karahi Masala",
+      "3 tbsp olive oil",
+      "1 tsp paprika",
+      "1 tsp cumin",
+      "Salt and black pepper",
+      "6 large free-range eggs",
+      "100g feta cheese, crumbled",
+      "Fresh coriander",
+      "Green chillies, sliced",
+      "Crusty bread to serve"
+    ],
+    steps: [
+      "Soften the onions in olive oil in a wide pan for about 8 minutes. Add the garlic and cook for 1 more minute.",
+      "Stir in the karahi masala, paprika and cumin for 1 minute.",
+      "Add the crushed tomatoes, season, and simmer for 12–15 minutes until thick.",
+      "Make six wells in the sauce and crack an egg into each.",
+      "Cover and cook over medium-low heat for 6–8 minutes, until the whites are set. Cook longer for firm yolks.",
+      "Top with crumbled feta, coriander and sliced chillies.",
+      "Serve from the pan with crusty bread."
+    ]
+  },
+  "tandoori-chicken-pizza": {
+    title: "Tandoori chicken pizza", category: "SMALL PLATES",
+    subtitle: "Charred tandoori chicken, mozzarella and red onion on a crisp base with mango chutney.",
+    image: "assets/tandoori-chicken-pizza.webp", imageAlt: "Tandoori chicken pizza with red onion and mozzarella",
+    prep: "20 min + 1 hr marinating", cook: "30 min", serves: "2 pizzas",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "400g boneless chicken thigh, cubed",
+      "2 tbsp TAVAAZO Tandoori Masala",
+      "100g yoghurt",
+      "1 tbsp oil",
+      "Salt",
+      "2 pizza bases (store-bought or homemade)",
+      "200ml passata seasoned with garlic and oregano",
+      "200g mozzarella, shredded",
+      "½ red onion, thinly sliced",
+      "Green chillies, sliced",
+      "Fresh coriander after baking",
+      "2 tbsp mango chutney (drizzled at the end)"
+    ],
+    steps: [
+      "Mix the chicken with tandoori masala, yoghurt, oil and salt. Cover and refrigerate for at least 1 hour.",
+      "Cook the chicken in a hot pan or under the grill for 12–15 minutes, until cooked through and lightly charred. Slice it.",
+      "Heat the oven to 230°C and spread the seasoned passata over the pizza bases.",
+      "Top with mozzarella, red onion, green chillies and the cooked tandoori chicken.",
+      "Bake for 12–14 minutes, until the crust is golden and the cheese bubbles.",
+      "Finish with fresh coriander and a drizzle of mango chutney."
+    ]
+  },
+  "samosa-spring-rolls": {
+    title: "Samosa spring rolls", category: "SMALL PLATES",
+    subtitle: "Crisp spring-roll wrappers filled with spiced mince, potato and fresh coriander.",
+    image: "assets/samosa-spring-rolls.webp", imageAlt: "Golden spring rolls with a spiced mince and potato filling",
+    prep: "30 min", cook: "20 min", serves: "20 rolls",
+    source: "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk", sourceLabel: "Open the TAVAAZO cookbook",
+    ingredients: [
+      "300g lamb or beef mince",
+      "2 medium potatoes, boiled and mashed",
+      "1½ tbsp TAVAAZO Qeema Masala",
+      "1 small onion, finely diced",
+      "2 green chillies, minced",
+      "Handful fresh coriander",
+      "Salt",
+      "1 tsp oil",
+      "20 spring roll wrappers (from Asian grocery)",
+      "Oil for deep frying",
+      "Flour-water paste for sealing"
+    ],
+    steps: [
+      "Cook the mince and onion in 1 tsp oil. Stir in the qeema masala and cook until the mince is cooked through.",
+      "Mix the cooked mince with the mashed potato, chillies and coriander. Season with salt.",
+      "Place about 2 tbsp of filling on a wrapper. Fold and roll firmly, sealing the edge with flour-water paste. Repeat.",
+      "Fry the rolls in batches at 175°C for 4–5 minutes until golden and crisp.",
+      "Drain and serve hot, with mint chutney if you like."
+    ]
   }
 };
 
