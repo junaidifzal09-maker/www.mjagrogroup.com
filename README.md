@@ -1,3 +1,7 @@
 # TAVAAZO Recipes
 
-Static recipe landing page for TAVAAZO. Serve the project directory with a static HTTP server to preview it locally.
+Run `node build.mjs` with Node.js 20 or later to generate the static site. Serve `dist/` with an HTTP static server that serves directory indexes.
+
+Recipe ingredients and instructions are in `recipes.json`. Recipe categories, product pairings, dietary notes, Roman Urdu names and seasonal collections are in `recipe-metadata.mjs`.
+
+Set `SITE_ORIGIN` when deploying on a different domain. It controls canonical URLs, the sitemap, social previews and recipe structured data.
