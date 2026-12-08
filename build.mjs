@@ -1,7 +1,6 @@
-import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { access, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { categories } from './recipe-metadata.mjs';
 import { writeRecipePdf } from './recipe-print.mjs';
-import { buildRecipeImages } from './recipe-images.mjs';
 
 const origin = (process.env.SITE_ORIGIN || 'https://tavaazo-recipes.discordsdiscords.chatgpt.site').replace(/\/$/, '');
 const template = await readFile('index.html', 'utf8');
@@ -34,10 +33,6 @@ const recipes = Object.values(data).map(recipe => {
     url: `/recipes/${slug}/`, action: slug === 'mango-lassi' ? 'Make step by step' : 'Cook step by step' };
 });
 const recipesBySlug = new Map(recipes.map(recipe => [recipe.slug, recipe]));
-await mkdir('dist/assets', { recursive: true });
-await cp('assets', 'dist/assets', { recursive: true });
-await buildRecipeImages(recipes);
-const featured = recipesBySlug.get('chicken-biryani');
 const seasonal = Object.fromEntries(['Ramadan', 'Eid'].map(label => [
   label, recipes.filter(recipe => recipe.collections.includes(label)),
 ]));
@@ -49,49 +44,15 @@ const facts = (r) => `<dl class="card-facts">
   <div><dt>Spice</dt><dd class="spice-value">${h(r.heat)}</dd></div>
   ${r.waitMinutes ? `<div><dt>Wait</dt><dd>${duration(r.waitMinutes)} ${h(r.waitNote || "")}</dd></div>` : ""}</dl>`;
 const title = (r) => `<span data-name-english="${h(r.title)}" data-name-urdu="${h(r.urdu)}">${h(r.title)}</span>`;
-const productLink = (r, placement) => {
-  const url = new URL(r.product.storeUrl);
-  url.searchParams.set('utm_source', 'tavaazo-recipes');
-  url.searchParams.set('utm_medium', 'recipe-page');
-  url.searchParams.set('utm_campaign', r.slug);
-  url.searchParams.set('utm_content', placement);
-  return h(url.href);
-};
-const ingredientMarkup = (r, ingredient) => {
-  const name = `TAVAAZO ${r.product.name}`;
-  const index = ingredient.indexOf(name);
-  if (index < 0) return h(ingredient);
-  return `${h(ingredient.slice(0, index))}<a href="${productLink(r, 'ingredient')}">${h(name)}</a>${h(ingredient.slice(index + name.length))}`;
-};
-const packshots = {
-  'Tandoori / BBQ Masala': 'tandoori-bbq',
-  'Nihari Masala': 'nihari-masala',
-  'Pakora Mix': 'pakora-mix',
-  'Sabzi & Bhaji Masala': 'sabzi-bhaji',
-  'Ginger Garlic Paste': 'ginger-garlic-paste',
-};
-const productCard = (r) => {
-  const packshot = packshots[r.product.name];
-  return `<aside class="product-card" aria-labelledby="blend-title">
-    ${packshot ? `<img src="/assets/${packshot}.webp" alt="" loading="lazy" decoding="async">` : ''}
-    <div><p class="eyebrow">THE SPICE BLEND</p>
-    <h2 id="blend-title">TAVAAZO ${h(r.product.name)}</h2>
-    <a class="button button-green" href="${productLink(r, 'card')}">View product</a></div>
-  </aside>`;
-};
-const photo = (r, { alt = '', sizes, loading = '', priority = '' }) =>
-  `<img src="${r.photos.path}" srcset="${r.photos.srcset}" sizes="${sizes}" alt="${h(alt)}" width="${r.photos.width}" height="${r.photos.height}" decoding="async"${loading ? ` loading="${loading}"` : ''}${priority ? ` fetchpriority="${priority}"` : ''}>`;
+const product = (r) => `<a class="blend-tag" href="${h(r.product.storeUrl)}">With ${h(r.product.name)}</a>`;
 const cards = recipes.map((r, index) => {
   const search = [r.title, r.urdu, r.blurb, r.category, r.product.name, r.keywords.primary, ...r.keywords.secondary, ...r.keywords.aliases, ...r.ingredientLines].filter(Boolean).join(' ');
   return `<article class="recipe-card" data-category="${r.group}" data-search="${h(search)}" data-prep="${r.prepMinutes}" data-total="${elapsed(r)}" data-spice="${h(r.heat)}" data-diet-tags="${h(r.dietTags.join(' '))}" data-halal="${r.halal}">
-  <div class="recipe-card-copy">
-    <p class="recipe-category">${h(r.category)}</p>
-    <h3><a class="recipe-card-link" href="${r.url}">${title(r)}</a></h3>
-    <p>${h(r.blurb)}</p>
-    <span class="blend-tag">With ${h(r.product.name)}</span>
-  </div>
-  <div class="recipe-photo">${photo(r, { alt: r.image.alt, sizes: '(max-width: 650px) 88vw, (max-width: 1050px) 42vw, 26vw', loading: index < 3 ? '' : 'lazy' })}</div>
-  <div class="recipe-footer"><span>${duration(elapsed(r))} total</span><a href="${r.url}#cook">${r.action}</a></div>
+  <a class="recipe-photo" href="${r.url}" tabindex="-1" aria-hidden="true"><img src="/${h(r.image.src)}" alt="" width="${r.image.width}" height="${r.image.height}" ${index < 3 ? '' : 'loading="lazy"'} decoding="async"></a>
+  <p class="recipe-category">${h(r.category)}</p>
+  <h3><a class="recipe-card-link" href="${r.url}">${title(r)}</a></h3><p>${h(r.blurb)}</p>
+  ${facts(r)}
+  <div class="recipe-footer"><a href="${r.url}#cook">${r.action}</a>${product(r)}</div>
 </article>`;
 }).join('\n');
 const filters = Object.entries({ all: 'All recipes', ...categories }).map(([key, label]) =>
@@ -107,8 +68,9 @@ const indexSchema = schemaText({
   '@type': 'ItemList',
   itemListElement: recipes.map((r, index) => ({ '@type': 'ListItem', position: index + 1, url: origin + r.url })),
 });
-const heroPhoto = photo(featured, { alt: featured.image.alt, sizes: '(max-width: 650px) 100vw, 54vw', priority: 'high' });
-const home = { origin, filters, count: recipes.length, cards, seasonal: seasonalSection, enquiry, partner, indexSchema, heroPhoto };
+const home = { origin, filters, count: recipes.length, cards, seasonal: seasonalSection, enquiry, partner, indexSchema };
+await mkdir('dist/assets', { recursive: true });
+await cp('assets', 'dist/assets', { recursive: true });
 for (const file of ['styles.css','script.js','recipe-tools.js']) await cp(file, `dist/${file}`);
 await writeFile('dist/index.html', template.replace(/\{\{(\w+)\}\}/g, (_, key) => String(home[key])));
 const durations = (r) => ({
@@ -116,6 +78,7 @@ const durations = (r) => ({
   totalTime: `PT${elapsed(r)}M`,
 });
 for (const r of recipes) {
+  await access(r.image.src);
   const canonical = origin + r.url;
   const schema = {
     '@context': 'https://schema.org', '@type': 'Recipe', name: r.title, description: r.blurb,
@@ -141,15 +104,14 @@ for (const r of recipes) {
   <script src="/recipe-tools.js" defer></script>
 </head>
 <body class="recipe-page">
-  <a class="skip-link" href="#recipe-main">Skip to recipe</a>
   <header class="site-header"><a class="brand" href="/"><img src="/assets/tavaazo-logo.svg" alt="TAVAAZO"></a><a class="header-cta" href="/#recipes">All recipes</a></header>
-  <main id="recipe-main">
+  <main>
     <article class="section-wrap recipe-main">
       <div class="recipe-detail">
         <div><p class="eyebrow">${h(r.category)}</p><h1>${title(r)}</h1><p>${h(r.blurb)}</p>
         ${facts(r)}
         <p class="recipe-note">Difficulty <span class="spice-value">${h(r.difficulty)}</span></p>
-        <div class="recipe-actions"><button id="cook" class="button button-green" type="button">${r.action}</button></div>
+        <div class="recipe-actions"><button id="cook" class="button button-green" type="button">${r.action}</button>${product(r)}</div>
         <div class="recipe-actions">
           <a href="${h(shareUrl.href)}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
           <button id="copy-recipe-link" type="button" hidden>Copy recipe link</button>
@@ -158,12 +120,11 @@ for (const r of recipes) {
         <label id="manual-recipe-link" hidden>Recipe link <input type="url" value="${h(canonical)}" readonly></label>
         <p class="recipe-note share-status" id="share-status" role="status"></p>
         <label class="recipe-language">Dish name <select id="dish-language"><option value="en">English</option><option value="ur-Latn">Roman Urdu</option></select></label></div>
-        ${photo(r, { alt: r.image.alt, sizes: '(max-width: 650px) 88vw, 43vw', priority: 'high' })}
+        <img src="/${h(r.image.src)}" alt="${h(r.image.alt)}" width="${r.image.width}" height="${r.image.height}" fetchpriority="high">
       </div>
-      ${productCard(r)}
       <div class="recipe-detail-content">
         <section aria-labelledby="ingredients-title"><h2 id="ingredients-title">Ingredients</h2>
-          ${r.ingredients.map(group => `${group.title ? `<h3>${h(group.title)}</h3>` : ""}<ul>${group.items.map(x => `<li>${ingredientMarkup(r, x)}</li>`).join("")}</ul>`).join("")}${allergen}
+          ${r.ingredients.map(group => `${group.title ? `<h3>${h(group.title)}</h3>` : ""}<ul>${group.items.map(x => `<li>${h(x)}</li>`).join("")}</ul>`).join("")}${allergen}
         </section>
         <section aria-labelledby="method-title"><h2 id="method-title">Method</h2>
           <ol>${r.steps.map((x, i) => `<li id="step-${i + 1}">${h(x)}</li>`).join('')}</ol>
@@ -171,10 +132,6 @@ for (const r of recipes) {
       </div>
       ${r.source?.startsWith('https://www.mjagrogroup.com/') ? `<p class="recipe-note"><a href="${h(r.source)}">View the MJ Agro recipe</a></p>` : ''}
       ${[["Tip", r.tip], ["Chef’s note", r.chefNote], ["Serving", r.serving], ["Make ahead", r.makeAhead]].filter(([, text]) => text).map(([label, text]) => `<p><strong>${label}</strong> ${h(text)}</p>`).join("")}
-      <section class="recipe-repeat" aria-labelledby="repeat-title">
-        <h2 id="repeat-title">Cook it again</h2>
-        <a href="${productLink(r, 'closing')}">View TAVAAZO ${h(r.product.name)}</a>
-      </section>
       ${r.relatedSlugs.length ? `<section aria-labelledby="related-title"><h2 id="related-title">Related recipes</h2><ul class="link-list">${r.relatedSlugs.map(slug => {
         const related = recipesBySlug.get(slug);
         if (!related) throw new Error(`Unknown related recipe: ${slug}`);
