@@ -9,12 +9,40 @@ const mins = (value) => [...value.matchAll(/(\d+)\s*(hours?|hrs?|minutes?|mins?)
   .reduce((sum, [, n, unit]) => sum + Number(n) * (unit.startsWith('h') ? 60 : 1), 0);
 const productUrl = (key) => `https://www.mjagrogroup.com/products/${key}/`;
 const mail = 'info@mjagrogroup.com';
+const partner = 'S&amp;J Foods France';
+const annachiNihari = 'https://annachi.fr/product/tavaazo-nihari-masala-120g/';
+const annachiSindhi = 'https://annachi.fr/product/tavaazo-sindhi-biryani-masala-120g/';
 const stockists = `<section class="section-wrap utility-section" id="where-to-buy" aria-labelledby="buy-title">
-  <p class="eyebrow">EU STOCKISTS</p><h2 id="buy-title">Where to buy</h2>
-  <p>Annachi Supermarket offers online ordering to supported EU destinations and pickup at 20 Boulevard de la Muette, Garges-lès-Gonesse, France. Check availability and delivery at checkout.</p>
-  <ul class="link-list"><li><a href="https://annachi.fr/product/tavaazo-nihari-masala-120g/">Nihari Masala at Annachi</a></li>
-  <li><a href="https://annachi.fr/product/tavaazo-sindhi-biryani-masala-120g/">Sindhi Biryani Masala at Annachi</a></li>
-  <li><a href="mailto:${mail}?subject=TAVAAZO%20EU%20stockist%20enquiry">Ask MJ Agro for a local stockist</a></li></ul>
+  <p class="eyebrow">EUROPE &amp; UNITED KINGDOM</p><h2 id="buy-title">Where to buy TAVAAZO</h2>
+  <p><strong>${partner}</strong> is TAVAAZO’s strategic brand and distribution partner in the EU, based in Groslay, France.</p>
+  <p>Check each retailer’s product page or call the shop before visiting. Availability can differ by SKU, location and delivery postcode.</p>
+  <div class="seasonal-grid">
+    <div>
+      <h3>France</h3>
+      <ul class="link-list">
+        <li><strong>Annachi Supermarket</strong> · Online stock and click &amp; collect at 20 Boulevard de la Muette, 95140 Garges-lès-Gonesse. <a href="${annachiNihari}">Nihari Masala</a> · <a href="${annachiSindhi}">Sindhi Biryani Masala</a>.</li>
+        <li><strong>Chozhan Palporul Vaanibam</strong> · Online stock and store pickup at 5 Rue Joseph Hénaff, 93700 Drancy. <a href="https://www.chozhan.fr/fr/products/tavaazo-tikka-boti-masala-100g">Tikka Boti Masala</a> · <a href="https://www.chozhan.fr/fr/products/tavaazo-tandoori-bbq-masala-100g">Tandoori BBQ Masala</a>.</li>
+        <li><strong>AJWA Boucherie &amp; Alimentation</strong> · S&amp;J Foods location at 25 Avenue du Général Gallieni, 93200 Saint-Denis. Check TAVAAZO availability before visiting. <a href="https://annuaire-entreprises.data.gouv.fr/etablissement/93456033500028">Location details</a>.</li>
+        <li><strong>ABM Grossiste</strong> · Trade wholesaler at 7 Rue Maryse Bastié, 93120 La Courneuve. <a href="https://abmgrossiste.com/en/products/tavaazo-biryani-masala-100g-x-6-pack-melange-depices-classique-pour-biryani">Biryani Masala, case of six</a>, listed on backorder when checked.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Spain</h3>
+      <p><strong>Sheikh Cash &amp; Carry</strong> lists the TAVAAZO masala range online and has a physical location at Carrer d’Alarcón 126, 08930 Sant Adrià de Besòs, Barcelona. Contact the store for current SKU availability.</p>
+      <ul class="link-list"><li><a href="https://sheikhcashandcarry.com/">View the featured TAVAAZO range</a></li><li><a href="https://sheikhcashandcarry.com/faq/">Check store and ordering details</a></li></ul>
+    </div>
+    <div>
+      <h3>Germany, Belgium and other EU markets</h3>
+      <p>Annachi publishes online delivery coverage for Germany, Belgium, the Netherlands, Luxembourg, Italy, Austria, Ireland, Denmark, Portugal, Czechia, Poland, Hungary, Estonia, Latvia, Lithuania, Slovenia and Slovakia, as well as France and Spain.</p>
+      <ul class="link-list"><li><a href="${annachiNihari}">Check Annachi’s product and delivery information</a></li></ul>
+    </div>
+    <div>
+      <h3>United Kingdom</h3>
+      <p>Ask MJ Agro for the latest UK stockist or wholesale availability. Include your town or postcode and the products you’re looking for.</p>
+      <ul class="link-list"><li><a href="mailto:${mail}?subject=TAVAAZO%20UK%20stockist%20enquiry">Ask about UK availability</a></li></ul>
+    </div>
+  </div>
+  <p class="recipe-note"><a href="mailto:${mail}?subject=TAVAAZO%20EU%20distribution%20enquiry">Enquire about EU distribution and trade supply</a></p>
 </section>`;
 const enquiry = `<section class="section-wrap utility-section" id="trade-enquiry" aria-labelledby="trade-title">
   <p class="eyebrow">CATERERS AND RESTAURANTS</p><h2 id="trade-title">Bulk-pack enquiries</h2>
@@ -63,7 +91,7 @@ const seasonalSection = `<section class="section-wrap utility-section" id="ramad
   return `<li><a href="${recipe.url}">${title(recipe)}</a></li>`;
 }).join('')}</ul></div>`).join('')}</div>
 </section>`;
-const home = { origin, filters, count: recipes.length, cards, seasonal: seasonalSection, stockists, enquiry };
+const home = { origin, filters, count: recipes.length, cards, seasonal: seasonalSection, stockists, enquiry, partner };
 await mkdir('dist/assets', { recursive: true });
 await cp('assets', 'dist/assets', { recursive: true });
 for (const file of ['styles.css','script.js','recipe-tools.js']) await cp(file, `dist/${file}`);
@@ -145,7 +173,7 @@ for (const r of recipes) {
       </div>
     </dialog>
   </main>
-  <footer class="site-footer"><a href="/"><img src="/assets/tavaazo-logo.svg" alt="TAVAAZO"></a><span>© TAVAAZO · MJ Agro Group</span></footer>
+  <footer class="site-footer"><a href="/"><img src="/assets/tavaazo-logo.svg" alt="TAVAAZO"></a><span>© TAVAAZO · MJ Agro Group<br>EU strategic brand and distribution partner: ${partner}</span></footer>
   <script type="application/json" id="cook-data">${schemaText({ingredients: r.ingredients, steps: r.steps, yield: parseInt(r.serves, 10)})}</script>
 </body>
 </html>`;
