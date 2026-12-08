@@ -307,12 +307,28 @@
   padding-block: 4px;
   line-height: 1.55;
 }
-.recipe-actions button:not(.button), #timers button, #timer-status button {
+.recipe-actions button:not(.button), .recipe-actions .recipe-print-link, #timers button, #timer-status button {
   cursor: pointer;
   color: var(--forest);
   border: 1px solid #688174;
   background: var(--paper);
   padding: 8px 10px;
+}
+.recipe-actions .recipe-print-link, .recipe-actions #copy-recipe-link {
+  min-height: 44px;
+}
+.recipe-actions .recipe-print-link {
+  display: inline-flex;
+  align-items: center;
+}
+#manual-recipe-link input {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  font-size: 1rem;
+}
+.share-status:empty {
+  margin: 0;
 }
 .recipe-actions .button, .trade-form .button {
   border: 0;
@@ -387,7 +403,7 @@
     height: auto;
     padding: 0 0 10mm;
   }
-  .recipe-page :is(.header-cta, .recipe-actions, .recipe-language, .utility-section, .site-footer, dialog) {
+  .recipe-page :is(.header-cta, .recipe-actions, .recipe-language, .utility-section, .site-footer, #manual-recipe-link, .share-status, dialog) {
     display: none;
   }
   .recipe-main {

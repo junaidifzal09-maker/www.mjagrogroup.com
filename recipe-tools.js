@@ -175,7 +175,23 @@ function openCook() {
 
 cook.addEventListener('click', openCook);
 document.querySelector('#close-cook').addEventListener('click', () => dialog.close());
-document.querySelector('#print-recipe').addEventListener('click', () => window.print());
+const copyRecipeLink = document.querySelector('#copy-recipe-link');
+const manualRecipeLink = document.querySelector('#manual-recipe-link');
+const recipeLink = manualRecipeLink.querySelector('input');
+const shareStatus = document.querySelector('#share-status');
+copyRecipeLink.hidden = false;
+copyRecipeLink.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(recipeLink.value);
+    manualRecipeLink.hidden = true;
+    shareStatus.textContent = 'Recipe link copied.';
+  } catch {
+    manualRecipeLink.hidden = false;
+    recipeLink.focus();
+    recipeLink.select();
+    shareStatus.textContent = 'Copy the selected link and paste it into WhatsApp.';
+  }
+});
 previous.addEventListener('click', () => { currentStep -= 1; renderStep(); });
 next.addEventListener('click', () => {
   if (currentStep === steps.length - 1) dialog.close();

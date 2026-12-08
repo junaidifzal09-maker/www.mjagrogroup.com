@@ -1,6 +1,6 @@
 # TAVAAZO Recipes
 
-Run `node build.mjs` with Node.js 20 or later to generate the static site. Serve `dist/` with an HTTP static server that serves directory indexes.
+With Node.js 20.19 or later, run `npm ci` and then `node build.mjs` to generate the static site and printable recipe PDFs. Serve `dist/` with an HTTP static server that serves directory indexes.
 
 Recipe ingredients and instructions are in `recipes.json`. Recipe categories, product pairings, dietary notes, Roman Urdu names and seasonal collections are in `recipe-metadata.mjs`.
 

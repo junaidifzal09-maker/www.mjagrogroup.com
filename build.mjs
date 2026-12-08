@@ -1,5 +1,6 @@
 import { access, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { categories, details, keywords, products, seasonal, vegetarian } from './recipe-metadata.mjs';
+import { writeRecipePdf } from './recipe-print.mjs';
 
 const origin = (process.env.SITE_ORIGIN || 'https://tavaazo-recipes.discordsdiscords.chatgpt.site').replace(/\/$/, '');
 const template = await readFile('index.html', 'utf8');
@@ -10,10 +11,6 @@ const mins = (value) => [...value.matchAll(/(\d+)\s*(hours?|hrs?|minutes?|mins?)
 const productUrl = (key) => `https://www.mjagrogroup.com/products/${key}/`;
 const mail = 'info@mjagrogroup.com';
 const partner = 'S&amp;J Foods France';
-const stockists = `<section class="section-wrap utility-section" id="where-to-buy" aria-labelledby="buy-title">
-  <p class="eyebrow">EUROPE &amp; UNITED KINGDOM</p><h2 id="buy-title">Find a TAVAAZO store</h2>
-  <p>Nearest-store lookup is currently unavailable.</p>
-</section>`;
 const enquiry = `<section class="section-wrap utility-section" id="trade-enquiry" aria-labelledby="trade-title">
   <p class="eyebrow">CATERERS AND RESTAURANTS</p><h2 id="trade-title">Bulk-pack enquiries</h2>
   <p>Enquire about TAVAAZO product availability and bulk pack sizes for your business.</p>
@@ -61,7 +58,7 @@ const seasonalSection = `<section class="section-wrap utility-section" id="ramad
   return `<li><a href="${recipe.url}">${title(recipe)}</a></li>`;
 }).join('')}</ul></div>`).join('')}</div>
 </section>`;
-const home = { origin, filters, count: recipes.length, cards, seasonal: seasonalSection, stockists, enquiry, partner };
+const home = { origin, filters, count: recipes.length, cards, seasonal: seasonalSection, enquiry, partner };
 await mkdir('dist/assets', { recursive: true });
 await cp('assets', 'dist/assets', { recursive: true });
 for (const file of ['styles.css','script.js','recipe-tools.js']) await cp(file, `dist/${file}`);
@@ -82,7 +79,10 @@ for (const r of recipes) {
     recipeCuisine: 'South Asian', recipeIngredient: r.ingredients,
     recipeInstructions: r.steps.map((text, i) => ({ '@type': 'HowToStep', text, url: `${canonical}#step-${i + 1}` })),
   };
-  const allergen = `<p class="allergen-note"><strong>Allergen notes</strong> ${h(r.allergens)}. Check spice mixes, sauces and other packaged ingredients for allergens and cross-contact.</p>`;
+  const allergenText = `${r.allergens}. Check spice mixes, sauces and other packaged ingredients for allergens and cross-contact.`;
+  const allergen = `<p class="allergen-note"><strong>Allergen notes</strong> ${h(allergenText)}</p>`;
+  const shareUrl = new URL('https://api.whatsapp.com/send');
+  shareUrl.searchParams.set('text', `${r.title} | TAVAAZO\n${canonical}`);
   const html = `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -104,9 +104,12 @@ for (const r of recipes) {
         ${facts(r)}
         <div class="recipe-actions"><button id="cook" class="button button-green" type="button">${r.action}</button>${product(r)}</div>
         <div class="recipe-actions">
-          <a href="https://wa.me/?text=${encodeURIComponent(r.title + ' | TAVAAZO ' + canonical)}">Share on WhatsApp</a>
-          <button id="print-recipe" type="button">Print recipe</button>
+          <a href="${h(shareUrl.href)}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
+          <button id="copy-recipe-link" type="button" hidden>Copy recipe link</button>
+          <a class="recipe-print-link" href="${r.url}recipe.pdf" download="${r.slug}.pdf">Print recipe (PDF)</a>
         </div>
+        <label id="manual-recipe-link" hidden>Recipe link <input type="url" value="${h(canonical)}" readonly></label>
+        <p class="recipe-note share-status" id="share-status" role="status"></p>
         <label class="recipe-language">Dish name <select id="dish-language"><option value="en">English</option><option value="ur-Latn">Roman Urdu</option></select></label></div>
         <img src="/${h(r.image)}" alt="${h(r.imageAlt)}" width="640" height="480" fetchpriority="high">
       </div>
@@ -120,7 +123,6 @@ for (const r of recipes) {
       </div>
       ${r.source?.startsWith('https://www.mjagrogroup.com/') ? `<p class="recipe-note"><a href="${h(r.source)}">View the MJ Agro recipe</a></p>` : ''}
     </article>
-    ${stockists}
     <dialog class="recipe-dialog" id="recipe-dialog" aria-labelledby="cook-title">
       <div class="dialog-shell">
         <div class="dialog-topline"><strong id="cook-title">${h(r.title)}</strong><button class="dialog-close" id="close-cook" type="button" aria-label="Close cook-along">×</button></div>
@@ -149,7 +151,10 @@ for (const r of recipes) {
 </html>`;
   const directory = `dist/recipes/${r.slug}`;
   await mkdir(directory, { recursive: true });
-  await writeFile(`${directory}/index.html`, html);
+  await Promise.all([
+    writeFile(`${directory}/index.html`, html),
+    writeRecipePdf(`${directory}/recipe.pdf`, r, { canonical, blend: products[r.product], allergenText }),
+  ]);
 }
 await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', ...recipes.map(r => r.url)].map(url => `<url><loc>${h(origin + url)}</loc></url>`).join('\n')}\n</urlset>\n`);
 await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);

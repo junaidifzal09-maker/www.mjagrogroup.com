@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "pdfkit": "0.21.0"
+  },
+  "name": "tavaazo-recipes",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "private": true
+}
