@@ -23,6 +23,7 @@ const stockists = `<section class="section-wrap utility-section" id="where-to-bu
         <li><strong>Annachi Supermarket</strong> · Online stock and click &amp; collect at 20 Boulevard de la Muette, 95140 Garges-lès-Gonesse. <a href="${annachiNihari}">Nihari Masala</a> · <a href="${annachiSindhi}">Sindhi Biryani Masala</a>.</li>
         <li><strong>Chozhan Palporul Vaanibam</strong> · Online stock and store pickup at 5 Rue Joseph Hénaff, 93700 Drancy. <a href="https://www.chozhan.fr/fr/products/tavaazo-tikka-boti-masala-100g">Tikka Boti Masala</a> · <a href="https://www.chozhan.fr/fr/products/tavaazo-tandoori-bbq-masala-100g">Tandoori BBQ Masala</a>.</li>
         <li><strong>AJWA Boucherie &amp; Alimentation</strong> · S&amp;J Foods location at 25 Avenue du Général Gallieni, 93200 Saint-Denis. Check TAVAAZO availability before visiting. <a href="https://annuaire-entreprises.data.gouv.fr/etablissement/93456033500028">Location details</a>.</li>
+        <li><strong>Danalakshmi – Grossiste des goûts du monde</strong> · Trade wholesaler at 15 Impasse Bloch Praeger, 93120 La Courneuve. Ask about TAVAAZO case stock and trade terms. <a href="https://www.danalakshmi.fr/">Danalakshmi website</a> · <a href="tel:+33184749680">+33 1 84 74 96 80</a> · <a href="mailto:contact@danalakshmi.fr">Email Danalakshmi</a>.</li>
         <li><strong>ABM Grossiste</strong> · Trade wholesaler at 7 Rue Maryse Bastié, 93120 La Courneuve. <a href="https://abmgrossiste.com/en/products/tavaazo-biryani-masala-100g-x-6-pack-melange-depices-classique-pour-biryani">Biryani Masala, case of six</a>, listed on backorder when checked.</li>
       </ul>
     </div>
@@ -32,7 +33,12 @@ const stockists = `<section class="section-wrap utility-section" id="where-to-bu
       <ul class="link-list"><li><a href="https://sheikhcashandcarry.com/">View the featured TAVAAZO range</a></li><li><a href="https://sheikhcashandcarry.com/faq/">Check store and ordering details</a></li></ul>
     </div>
     <div>
-      <h3>Germany, Belgium and other EU markets</h3>
+      <h3>Germany and Belgium</h3>
+      <ul class="link-list">
+        <li><strong>Kassan Super Markt</strong> · Retail grocery shop at Fischbacher Straße 4, 65197 Wiesbaden, Germany. Call to check which TAVAAZO products are available before visiting. <a href="https://www.kassanstore.com/">Kassan online shop</a> · <a href="tel:+4961120592982">+49 611 20592982</a>.</li>
+        <li><strong>Exotic City SRL</strong> · Trade wholesaler at Avenue de l’Expansion 1, 4432 Alleur, Belgium. Ask about TAVAAZO case stock and trade terms. <a href="https://exoticcity.be/en/">Exotic City wholesale catalogue</a> · <a href="mailto:info@exoticcity.be">Email Exotic City</a>.</li>
+      </ul>
+      <h3>Online delivery across the EU</h3>
       <p>Annachi publishes online delivery coverage for Germany, Belgium, the Netherlands, Luxembourg, Italy, Austria, Ireland, Denmark, Portugal, Czechia, Poland, Hungary, Estonia, Latvia, Lithuania, Slovenia and Slovakia, as well as France and Spain.</p>
       <ul class="link-list"><li><a href="${annachiNihari}">Check Annachi’s product and delivery information</a></li></ul>
     </div>
