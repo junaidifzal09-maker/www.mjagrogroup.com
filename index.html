@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c4937">
+  <meta name="description" content="Find a little inspiration for your next South Asian meal. Discover TAVAAZO recipes, spice blends and kitchen favourites.">
+  <title>Recipes for every table — TAVAAZO</title>
+  <link rel="icon" href="assets/tavaazo-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline"><span>Made for generous tables</span><span>Authentic South Asian flavour <i>✦</i> EU &amp; UK</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="TAVAAZO home"><img src="assets/tavaazo-logo.svg" alt="TAVAAZO — established 2024"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#recipes">Recipes</a><a href="#categories">Browse by mood</a><a href="#pantry">The pantry</a>
+    </nav>
+    <a class="header-cta" href="https://www.mjagrogroup.com/#products">Explore TAVAAZO</a>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> COOKING INSPIRATION, THE TAVAAZO WAY</p>
+        <h1>A little taste<br>of <em>together.</em></h1>
+        <p class="hero-intro">From the first sizzle to the last spoonful, find recipes that bring South Asian flavour home — simply, generously, and made to share.</p>
+        <div class="hero-actions"><a class="button button-orange" href="#recipes">Find your next favourite</a><a class="text-link" href="#categories">Browse by craving</a></div>
+        <div class="hero-notes"><span>Familiar flavours</span><span>Easy inspiration</span><span>Made for sharing</span></div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" fetchpriority="high" width="1400" height="933" src="assets/chicken-biryani.webp" alt="A generous platter of Pakistani chicken biryani">
+        <div class="hero-stamp"><span>MADE<br>TO SHARE</span><b>✳</b></div>
+        <div class="hero-caption"><span>THE FAMILY FAVOURITE</span><a href="https://www.mjagrogroup.com/recipes/chicken-biryani/">Chicken biryani</a></div>
+        <div class="hero-side-note">GOOD FOOD<br>TRAVELS<br>FAR.</div>
+      </div>
+      <div class="hero-bottom"><span>GOOD FOOD, GREAT COMPANY</span><span>THE KITCHEN IS YOURS <b>✦</b></span><span>RECIPES TO COME BACK TO</span></div>
+    </section>
+
+    <section class="recipes section-wrap" id="recipes">
+      <div class="section-heading">
+        <div><p class="eyebrow">A GOOD PLACE TO START</p><h2>Recipes with a story<br>worth <em>sharing.</em></h2></div>
+        <p class="section-blurb">A handful of much-loved dishes, with the TAVAAZO blend that brings each one to life.</p>
+      </div>
+      <div class="recipe-tools">
+        <div class="filters" role="group" aria-label="Filter recipes">
+          <button class="filter active" data-filter="all" aria-pressed="true">All recipes <span class="filter-count" data-count-for="all">10</span></button>
+          <button class="filter" data-filter="rice" aria-pressed="false">Rice &amp; biryani <span class="filter-count" data-count-for="rice">4</span></button>
+          <button class="filter" data-filter="curries" aria-pressed="false">Curries &amp; karahi <span class="filter-count" data-count-for="curries">4</span></button>
+          <button class="filter" data-filter="grill" aria-pressed="false">Grill &amp; BBQ <span class="filter-count" data-count-for="grill">1</span></button>
+          <button class="filter" data-filter="small-plates" aria-pressed="false">Small plates <span class="filter-count" data-count-for="small-plates">1</span></button>
+        </div>
+        <div class="search-controls">
+          <label class="search-box"><span class="sr-only">Search recipes by dish, ingredient, spice or category</span><span aria-hidden="true">⌕</span><input id="recipe-search" type="search" placeholder="Dish, ingredient, spice…" autocomplete="off" aria-controls="recipe-grid"></label>
+          <button id="clear-search" class="search-clear" type="button" hidden>Clear</button>
+          <label class="sort-control" for="recipe-sort"><span>Sort</span><select id="recipe-sort" aria-controls="recipe-grid"><option value="featured">Featured</option><option value="prep-asc">Prep: shortest</option><option value="prep-desc">Prep: longest</option><option value="total-asc">Prep + cook: shortest</option><option value="total-desc">Prep + cook: longest</option><option value="name-asc">Name: A–Z</option></select></label>
+        </div>
+      </div>
+      <div class="recipe-results"><p id="recipe-status" role="status" aria-live="polite">Showing 10 of 10 recipes</p><button id="clear-filters" class="clear-filters" type="button" hidden>Clear filters</button></div>
+      <div class="recipe-grid" id="recipe-grid">
+        <article class="recipe-card" data-category="rice" data-search="pakistani chicken biryani rice family masala">
+          <a class="recipe-photo" href="https://www.mjagrogroup.com/recipes/chicken-biryani/" aria-label="Explore Pakistani chicken biryani"><img src="assets/chicken-biryani.webp" alt="Pakistani chicken biryani, ready for the table" loading="lazy"></a>
+          <div class="recipe-meta"><span>RICE &amp; BIRYANI</span><span>FOR THE WHOLE TABLE</span></div>
+          <h3>Pakistani chicken biryani</h3><p>Fragrant rice, tender chicken and the kind of aroma that brings everyone to the kitchen.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="biryani">Cook step by step</button><span class="blend-tag">With Biryani Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="grill" data-search="chicken tikka boti barbecue bbq grill tandoori">
+          <a class="recipe-photo" href="https://www.mjagrogroup.com/recipes/chicken-tikka-boti/" aria-label="Explore chicken tikka boti"><img src="assets/chicken-tikka-boti.webp" alt="Smoky, spice-rubbed chicken tikka boti" loading="lazy"></a>
+          <div class="recipe-meta"><span>GRILL &amp; BBQ</span><span>FIRE UP THE GRILL</span></div>
+          <h3>Chicken tikka boti</h3><p>Bright, smoky and full of character — a crowd-pleaser whether it’s cooked outside or in.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="tikka">Cook step by step</button><span class="blend-tag">With Tikka Boti Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="small-plates" data-search="pakistani chapli kabab small plates grill kebab kabab">
+          <a class="recipe-photo" href="https://www.mjagrogroup.com/recipes/chapli-kabab/" aria-label="Explore Pakistani chapli kabab"><img src="assets/chapli-kabab.webp" alt="Pakistani chapli kabab with crisp, spice-flecked edges" loading="lazy"></a>
+          <div class="recipe-meta"><span>SMALL PLATES</span><span>A LITTLE SOMETHING EXTRA</span></div>
+          <h3>Pakistani chapli kabab</h3><p>Golden, savoury and made for passing around — lovely with naan and something cool on the side.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="chapli">Cook step by step</button><span class="blend-tag">With Chapli Kabab Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="rice" data-search="hyderabadi dum biryani basmati chicken saffron">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="hyderabadi" aria-label="Open Hyderabadi Dum Biryani recipe"><img src="assets/hyderabadi-dum-biryani.webp" alt="Hyderabadi dum biryani with saffron rice and fried onions" loading="lazy"></button>
+          <div class="recipe-meta"><span>RICE &amp; BIRYANI</span><span>SEALED &amp; SLOW-STEAMED</span></div>
+          <h3>Hyderabadi dum biryani</h3><p>Fragrant saffron rice and marinated chicken, sealed together for the slow-cooked dum finish.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="hyderabadi">Cook step by step</button><span class="blend-tag">With Biryani Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="rice" data-search="sindhi biryani chicken mutton dried plum alu bukhara">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="sindhi" aria-label="Open Sindhi Biryani recipe"><img src="assets/sindhi-biryani.webp" alt="Sindhi biryani with dried plums and green chillies" loading="lazy"></button>
+          <div class="recipe-meta"><span>RICE &amp; BIRYANI</span><span>TANGY &amp; GENEROUS</span></div>
+          <h3>Sindhi biryani</h3><p>A lively layered biryani with dried plums, green chilli and a tangy tomato-yoghurt masala.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="sindhi">Cook step by step</button><span class="blend-tag">With Biryani Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="rice" data-search="yakhni pulao mutton chicken broth basmati pilaf">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="yakhni" aria-label="Open Yakhni Pulao recipe"><img src="assets/yakhni-pulao.webp" alt="Yakhni pulao with tender meat and fragrant basmati rice" loading="lazy"></button>
+          <div class="recipe-meta"><span>RICE &amp; PULAO</span><span>COMFORT IN EVERY GRAIN</span></div>
+          <h3>Yakhni pulao</h3><p>Meat and basmati rice cooked in a gently spiced, deeply savoury broth.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="yakhni">Cook step by step</button><span class="blend-tag">With Biryani Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="curries" data-search="chicken qorma korma yoghurt fried onion creamy">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="chicken-qorma" aria-label="Open Chicken Qorma recipe"><img src="assets/chicken-qorma.webp" alt="Chicken qorma in a rich golden yoghurt and onion gravy" loading="lazy"></button>
+          <div class="recipe-meta"><span>CURRIES &amp; COMFORT</span><span>RICH &amp; REGAL</span></div>
+          <h3>Chicken qorma</h3><p>Slow-golden onions, yoghurt and warming spices make a deep, silky family-table gravy.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="chicken-qorma">Cook step by step</button><span class="blend-tag">With Qorma Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="curries" data-search="mutton shahi qorma korma cashew cream saffron">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="shahi-qorma" aria-label="Open Mutton Shahi Qorma recipe"><img src="assets/mutton-shahi-qorma.webp" alt="Mutton shahi qorma with saffron and a creamy cashew gravy" loading="lazy"></button>
+          <div class="recipe-meta"><span>CURRIES &amp; COMFORT</span><span>FOR A CELEBRATION</span></div>
+          <h3>Mutton shahi qorma</h3><p>Tender mutton in a celebratory gravy finished with cashew, cream and a little saffron.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="shahi-qorma">Cook step by step</button><span class="blend-tag">With Qorma Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="curries" data-search="peshawari karahi chicken mutton tomato ginger chilli">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="peshawari-karahi" aria-label="Open Peshawari Karahi recipe"><img src="assets/peshawari-karahi.webp" alt="Peshawari karahi with tomato masala, green chillies and ginger" loading="lazy"></button>
+          <div class="recipe-meta"><span>CURRIES &amp; KARAHI</span><span>BOLD &amp; TOMATO-RICH</span></div>
+          <h3>Peshawari karahi</h3><p>High-heat seared meat, ripe tomatoes, green chillies and a fresh ginger finish.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="peshawari-karahi">Cook step by step</button><span class="blend-tag">With Karahi Masala</span></div>
+        </article>
+        <article class="recipe-card" data-category="curries" data-search="white karahi chicken yoghurt cream white pepper">
+          <button class="recipe-photo recipe-image-trigger" type="button" data-recipe="white-karahi" aria-label="Open White Karahi recipe"><img src="assets/white-karahi.webp" alt="White karahi chicken in a pale cream sauce with green chilli and ginger" loading="lazy"></button>
+          <div class="recipe-meta"><span>CURRIES &amp; KARAHI</span><span>CREAMY &amp; MILD</span></div>
+          <h3>White karahi</h3><p>A pale, peppery yoghurt-and-cream karahi finished with green chilli and ginger.</p>
+          <div class="recipe-footer"><button class="recipe-detail-trigger" type="button" data-recipe="white-karahi">Cook step by step</button><span class="blend-tag">With Karahi Masala</span></div>
+        </article>
+      </div>
+      <div id="empty-state" class="empty-state" hidden><span>✳</span><p>No dishes match that search just yet.</p><button id="reset-search">Show every recipe</button></div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="categories-inner">
+        <div class="section-heading categories-heading"><div><p class="eyebrow">FOLLOW YOUR CRAVING</p><h2>What sounds good<br><em>today?</em></h2></div><p class="section-blurb">A pantry full of possibilities. Pick a mood and find the blend to match.</p></div>
+        <div class="category-grid">
+          <a class="category-card category-large" href="https://www.mjagrogroup.com/#products"><img src="assets/bombay-biryani.webp" alt="TAVAAZO Bombay Biryani Masala pack" loading="lazy"><span class="category-number">SLOW SUNDAYS</span><span class="category-title">Rice &amp; biryani</span></a>
+          <a class="category-card" href="https://www.mjagrogroup.com/#products"><img src="assets/tandoori-bbq.webp" alt="TAVAAZO Tandoori and BBQ Masala pack" loading="lazy"><span class="category-number">OVER THE FLAME</span><span class="category-title">BBQ &amp; tandoori</span></a>
+          <a class="category-card" href="https://www.mjagrogroup.com/#products"><img src="assets/nihari-masala.webp" alt="TAVAAZO Nihari Masala pack" loading="lazy"><span class="category-number">TAKE YOUR TIME</span><span class="category-title">Curries &amp; comfort</span></a>
+          <a class="category-card" href="https://www.mjagrogroup.com/#products"><img src="assets/sabzi-bhaji.webp" alt="TAVAAZO Sabzi and Bhaji Masala pack" loading="lazy"><span class="category-number">SOMETHING GREEN</span><span class="category-title">Veg &amp; everyday</span></a>
+          <a class="category-card" href="https://www.mjagrogroup.com/#products"><img src="assets/pakora-mix.webp" alt="TAVAAZO Pakora Mix pack" loading="lazy"><span class="category-number">LITTLE BITES</span><span class="category-title">Snacks &amp; chaat</span></a>
+        </div>
+        <a class="all-products-link" href="https://www.mjagrogroup.com/#products">See all TAVAAZO products</a>
+      </div>
+    </section>
+
+    <section class="pantry section-wrap" id="pantry">
+      <div class="pantry-photo"><img src="assets/ginger-garlic-paste.webp" alt="TAVAAZO Ginger Garlic Paste pack" loading="lazy"><span>THE LITTLE<br>THINGS MATTER.</span></div>
+      <div class="pantry-copy"><p class="eyebrow">A WELL-STOCKED KITCHEN</p><h2>Good things begin<br>with a <em>pinch.</em></h2><p>From warm, balanced masalas to the everyday essentials that save a little time, find a TAVAAZO favourite for the way you like to cook.</p><a class="button button-green" href="https://www.mjagrogroup.com/#products">Meet your pantry staples</a></div>
+    </section>
+
+    <section class="closing-note"><span class="closing-star">✳</span><p>Good food tastes even better<br>when there’s <em>room for one more.</em></p><a href="https://www.mjagrogroup.com/recipes/">More cooking inspiration</a></section>
+    <dialog id="recipe-dialog" class="recipe-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <div class="dialog-topline"><span class="dialog-kicker">COOK ALONG WITH TAVAAZO</span><button class="dialog-close" type="button" aria-label="Close recipe">×</button></div>
+        <div class="dialog-content">
+          <div class="dialog-recipe-head"><div><p class="eyebrow" id="dialog-category">RECIPE</p><h2 id="dialog-title"></h2><p class="dialog-subtitle" id="dialog-subtitle"></p></div><img id="dialog-image" alt=""></div>
+          <div class="recipe-facts"><span><small>PREP</small><b id="dialog-prep"></b></span><span><small>COOK</small><b id="dialog-cook"></b></span><span><small>SERVES</small><b id="dialog-serves"></b></span></div>
+          <details class="ingredients-panel"><summary>Ingredients <span id="ingredient-count"></span></summary><ul id="dialog-ingredients"></ul></details>
+          <section class="step-panel" aria-label="Cooking instructions">
+            <div class="step-heading"><span>YOUR COOKING STEPS</span><span id="step-count" aria-live="polite"></span></div>
+            <div class="step-progress" aria-hidden="true"><span id="step-progress-fill"></span></div>
+            <div class="step-body"><span class="step-number" id="step-number"></span><p id="step-text" aria-live="polite"></p></div>
+            <div class="step-controls"><button id="step-prev" type="button">Previous step</button><button id="step-next" type="button">Next step</button></div>
+          </section>
+          <a id="dialog-source" class="dialog-source" href="" target="_blank" rel="noopener noreferrer"><span id="dialog-source-label">See the full recipe on TAVAAZO</span></a>
+        </div>
+      </div>
+    </dialog>
+  </main>
+  <footer class="site-footer"><a href="#home"><img src="assets/tavaazo-logo.svg" alt="TAVAAZO"></a><span>South Asian flavour, made for every table.</span><span>© TAVAAZO · MJ Agro Group</span></footer>
+</body>
+</html>
