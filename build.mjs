@@ -12,7 +12,8 @@ const mail = 'info@mjagrogroup.com';
 const stockists = `<section class="section-wrap utility-section" id="where-to-buy" aria-labelledby="buy-title">
   <p class="eyebrow">EU STOCKISTS</p><h2 id="buy-title">Where to buy</h2>
   <p>Annachi Supermarket offers online ordering to supported EU destinations and pickup at 20 Boulevard de la Muette, Garges-lès-Gonesse, France. Check availability and delivery at checkout.</p>
-  <ul class="link-list"><li><a href="https://annachi.fr/?s=TAVAAZO&amp;post_type=product">Shop TAVAAZO at Annachi</a></li>
+  <ul class="link-list"><li><a href="https://annachi.fr/product/tavaazo-nihari-masala-120g/">Nihari Masala at Annachi</a></li>
+  <li><a href="https://annachi.fr/product/tavaazo-sindhi-biryani-masala-120g/">Sindhi Biryani Masala at Annachi</a></li>
   <li><a href="mailto:${mail}?subject=TAVAAZO%20EU%20stockist%20enquiry">Ask MJ Agro for a local stockist</a></li></ul>
 </section>`;
 const enquiry = `<section class="section-wrap utility-section" id="trade-enquiry" aria-labelledby="trade-title">
