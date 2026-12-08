@@ -122,3 +122,29 @@ document.querySelector('#trade-form').addEventListener('submit', event => {
   const body = lines.map(([label, field]) => `${label}: ${String(form.get(field)).trim()}`).join('\r\n');
   location.href = `mailto:info@mjagrogroup.com?subject=TAVAAZO%20bulk-pack%20enquiry&body=${encodeURIComponent(body)}`;
 });
+
+const pack = document.querySelector('.hero-pack');
+if ('IntersectionObserver' in window) {
+  const visibility = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) pack.classList.add('pack-seen');
+    pack.classList.toggle('pack-visible', entry.isIntersecting);
+  }, { threshold: 0.45 });
+  visibility.observe(pack);
+}
+
+const tiltPreference = matchMedia('(min-width: 651px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+for (const card of cards) {
+  const photo = card.querySelector('.recipe-photo');
+  card.addEventListener('pointermove', event => {
+    if (!tiltPreference.matches || event.pointerType !== 'mouse') return;
+    const { left, top, width, height } = card.getBoundingClientRect();
+    const x = (event.clientX - left) / width - 0.5;
+    const y = (event.clientY - top) / height - 0.5;
+    photo.style.setProperty('--tilt-x', `${-y * 6}deg`);
+    photo.style.setProperty('--tilt-y', `${x * 6}deg`);
+  }, { passive: true });
+  card.addEventListener('pointerleave', () => {
+    photo.style.removeProperty('--tilt-x');
+    photo.style.removeProperty('--tilt-y');
+  });
+}
