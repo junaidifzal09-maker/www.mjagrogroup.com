@@ -1,14 +1,11 @@
 import { access, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
-import { categories, details, keywords, products, seasonal, vegetarian } from './recipe-metadata.mjs';
+import { categories } from './recipe-metadata.mjs';
 import { writeRecipePdf } from './recipe-print.mjs';
 
 const origin = (process.env.SITE_ORIGIN || 'https://tavaazo-recipes.discordsdiscords.chatgpt.site').replace(/\/$/, '');
 const template = await readFile('index.html', 'utf8');
 const data = JSON.parse(await readFile('recipes.json', 'utf8'));
 const h = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const mins = (value) => [...value.matchAll(/(\d+)\s*(hours?|hrs?|minutes?|mins?)\b/gi)]
-  .reduce((sum, [, n, unit]) => sum + Number(n) * (unit.startsWith('h') ? 60 : 1), 0);
-const productUrl = (key) => `https://www.mjagrogroup.com/products/${key}/`;
 const mail = 'info@mjagrogroup.com';
 const partner = 'S&amp;J Foods France';
 const enquiry = `<section class="section-wrap utility-section" id="trade-enquiry" aria-labelledby="trade-title">
@@ -23,27 +20,37 @@ const enquiry = `<section class="section-wrap utility-section" id="trade-enquiry
   </form>
   <p class="recipe-note">Opens a draft addressed to <a href="mailto:${mail}">${mail}</a>. Send it from your email app.</p>
 </section>`;
-const recipes = Object.entries(data).map(([key, recipe]) => {
-  const [slug, group, spice, product, urdu, allergens] = details[key];
-  const prepMins = mins(recipe.prep);
-  const cookMins = mins(recipe.cook);
-  const halal = recipe.ingredients.some(x => /wine|beer|pork|bacon|gelatin/i.test(x)) ? 'review' : 'ready';
-  return { ...recipe, key, slug, group, category: categories[group], spice, cookMins, prepMins,
-    product, urdu, allergens, halal, vegetarian: vegetarian.has(key), url: `/recipes/${slug}/`,
-    action: key === 'mango-lassi' ? 'Make step by step' : 'Cook step by step' };
+const seenSlugs = new Set();
+const recipes = Object.values(data).map(recipe => {
+  const { slug, category: group, ingredients, prepMinutes, cookMinutes, waitMinutes } = recipe;
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || seenSlugs.has(slug)) throw new Error(`Invalid or duplicate recipe slug: ${slug}`);
+  if (!categories[group]) throw new Error(`Unknown recipe category for ${slug}: ${group}`);
+  if ([prepMinutes, cookMinutes, waitMinutes].some(x => !Number.isInteger(x) || x < 0)) throw new Error(`Invalid recipe time: ${slug}`);
+  seenSlugs.add(slug);
+  const ingredientLines = ingredients.flatMap(group => group.items);
+  const halal = ingredientLines.some(x => /wine|beer|pork|bacon|gelatin/i.test(x)) ? 'review' : 'ready';
+  return { ...recipe, group, category: categories[group], ingredientLines, halal,
+    url: `/recipes/${slug}/`, action: slug === 'mango-lassi' ? 'Make step by step' : 'Cook step by step' };
 });
+const recipesBySlug = new Map(recipes.map(recipe => [recipe.slug, recipe]));
+const seasonal = Object.fromEntries(['Ramadan', 'Eid'].map(label => [
+  label, recipes.filter(recipe => recipe.collections.includes(label)),
+]));
+const elapsed = r => r.prepMinutes + r.cookMinutes + r.waitMinutes;
+const duration = minutes => minutes % 60 === 0 && minutes ? `${minutes / 60} hr` : `${minutes} min`;
 const facts = (r) => `<dl class="card-facts">
-  <div><dt>Prep</dt><dd>${h(r.prep)}</dd></div><div><dt>Cook</dt><dd>${h(r.cook)}</dd></div>
+  <div><dt>Prep</dt><dd>${duration(r.prepMinutes)}</dd></div><div><dt>Cook</dt><dd>${h(r.cookDisplay || duration(r.cookMinutes))}</dd></div>
   <div><dt>${/^\d+$/.test(r.serves) ? 'Serves' : 'Makes'}</dt><dd>${h(r.serves)}</dd></div>
-  <div><dt>Spice</dt><dd class="spice-value">${h(r.spice)}</dd></div></dl>`;
+  <div><dt>Spice</dt><dd class="spice-value">${h(r.heat)}</dd></div>
+  ${r.waitMinutes ? `<div><dt>Wait</dt><dd>${duration(r.waitMinutes)} ${h(r.waitNote || "")}</dd></div>` : ""}</dl>`;
 const title = (r) => `<span data-name-english="${h(r.title)}" data-name-urdu="${h(r.urdu)}">${h(r.title)}</span>`;
-const product = (r) => `<a class="blend-tag" href="${productUrl(r.product)}">With ${h(products[r.product])}</a>`;
-const cards = recipes.map(r => {
-  const search = [r.title, r.urdu, r.subtitle, r.category, products[r.product], keywords[r.key], ...r.ingredients].filter(Boolean).join(' ');
-  return `<article class="recipe-card" data-category="${r.group}" data-search="${h(search)}" data-prep="${r.prepMins}" data-total="${r.cookMins + r.prepMins}" data-spice="${r.spice}" data-vegetarian="${r.vegetarian}" data-halal="${r.halal}">
-  <a class="recipe-photo" href="${r.url}" tabindex="-1" aria-hidden="true"><img src="/${h(r.image)}" alt="" loading="lazy" decoding="async"></a>
+const product = (r) => `<a class="blend-tag" href="${h(r.product.storeUrl)}">With ${h(r.product.name)}</a>`;
+const cards = recipes.map((r, index) => {
+  const search = [r.title, r.urdu, r.blurb, r.category, r.product.name, r.keywords.primary, ...r.keywords.secondary, ...r.keywords.aliases, ...r.ingredientLines].filter(Boolean).join(' ');
+  return `<article class="recipe-card" data-category="${r.group}" data-search="${h(search)}" data-prep="${r.prepMinutes}" data-total="${elapsed(r)}" data-spice="${h(r.heat)}" data-diet-tags="${h(r.dietTags.join(' '))}" data-halal="${r.halal}">
+  <a class="recipe-photo" href="${r.url}" tabindex="-1" aria-hidden="true"><img src="/${h(r.image.src)}" alt="" width="${r.image.width}" height="${r.image.height}" ${index < 3 ? '' : 'loading="lazy"'} decoding="async"></a>
   <p class="recipe-category">${h(r.category)}</p>
-  <h3><a class="recipe-card-link" href="${r.url}">${title(r)}</a></h3><p>${h(r.subtitle)}</p>
+  <h3><a class="recipe-card-link" href="${r.url}">${title(r)}</a></h3><p>${h(r.blurb)}</p>
   ${facts(r)}
   <div class="recipe-footer"><a href="${r.url}#cook">${r.action}</a>${product(r)}</div>
 </article>`;
@@ -53,30 +60,31 @@ const filters = Object.entries({ all: 'All recipes', ...categories }).map(([key,
 ).join('\n');
 const seasonalSection = `<section class="section-wrap utility-section" id="ramadan-eid" aria-labelledby="seasonal-title">
   <p class="eyebrow">RAMADAN &amp; EID</p><h2 id="seasonal-title">Recipes for iftar and Eid</h2>
-  <div class="seasonal-grid">${Object.entries(seasonal).map(([name, keys]) => `<div><h3>${name}</h3><ul class="link-list">${keys.map(key => {
-  const recipe = recipes.find(r => r.key === key);
-  return `<li><a href="${recipe.url}">${title(recipe)}</a></li>`;
-}).join('')}</ul></div>`).join('')}</div>
+  <div class="seasonal-grid">${Object.entries(seasonal).map(([name, entries]) => `<div><h3>${name}</h3><ul class="link-list">${entries.map(recipe => `<li><a href="${recipe.url}">${title(recipe)}</a></li>`).join('')}</ul></div>`).join('')}</div>
 </section>`;
-const home = { origin, filters, count: recipes.length, cards, seasonal: seasonalSection, enquiry, partner };
+const schemaText = (object) => JSON.stringify(object).replace(/</g, '\\u003c');
+const indexSchema = schemaText({
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  itemListElement: recipes.map((r, index) => ({ '@type': 'ListItem', position: index + 1, url: origin + r.url })),
+});
+const home = { origin, filters, count: recipes.length, cards, seasonal: seasonalSection, enquiry, partner, indexSchema };
 await mkdir('dist/assets', { recursive: true });
 await cp('assets', 'dist/assets', { recursive: true });
 for (const file of ['styles.css','script.js','recipe-tools.js']) await cp(file, `dist/${file}`);
 await writeFile('dist/index.html', template.replace(/\{\{(\w+)\}\}/g, (_, key) => String(home[key])));
 const durations = (r) => ({
-  prepTime: `PT${r.prepMins}M`,
-  cookTime: `PT${r.cookMins}M`,
-  totalTime: `PT${r.prepMins + r.cookMins}M`,
+  ...(r.cookMinutes ? { prepTime: `PT${r.prepMinutes}M`, cookTime: `PT${r.cookMinutes}M` } : {}),
+  totalTime: `PT${elapsed(r)}M`,
 });
-const schemaText = (object) => JSON.stringify(object).replace(/</g, '\\u003c');
 for (const r of recipes) {
-  await access(r.image);
+  await access(r.image.src);
   const canonical = origin + r.url;
   const schema = {
-    '@context': 'https://schema.org', '@type': 'Recipe', name: r.title, description: r.subtitle,
-    image: [`${origin}/${r.image}`], author: { '@type': 'Organization', name: 'TAVAAZO' },
+    '@context': 'https://schema.org', '@type': 'Recipe', name: r.title, description: r.blurb,
+    image: [`${origin}/${r.image.src}`], author: { '@type': 'Organization', name: 'TAVAAZO' },
     url: canonical, ...durations(r), recipeYield: r.serves, recipeCategory: r.category,
-    recipeCuisine: 'South Asian', recipeIngredient: r.ingredients,
+    recipeCuisine: 'South Asian', recipeIngredient: r.ingredientLines, keywords: [r.keywords.primary, ...r.keywords.secondary, ...r.keywords.aliases].join(", "),
     recipeInstructions: r.steps.map((text, i) => ({ '@type': 'HowToStep', text, url: `${canonical}#step-${i + 1}` })),
   };
   const allergenText = `${r.allergens}. Check spice mixes, sauces and other packaged ingredients for allergens and cross-contact.`;
@@ -87,10 +95,10 @@ for (const r of recipes) {
 <html lang="en-GB">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${h(r.title)} recipe | TAVAAZO</title><meta name="description" content="${h(r.subtitle)}">
+  <title>${h(r.seoTitle)} | TAVAAZO</title><meta name="description" content="${h(r.metaDescription)}">
   <link rel="canonical" href="${h(canonical)}"><link rel="icon" href="/assets/tavaazo-logo.svg" type="image/svg+xml">
   <meta property="og:type" content="article"><meta property="og:title" content="${h(r.title)} | TAVAAZO">
-  <meta property="og:description" content="${h(r.subtitle)}"><meta property="og:image" content="${h(schema.image[0])}">
+  <meta property="og:description" content="${h(r.metaDescription)}"><meta property="og:image" content="${h(schema.image[0])}">
   <meta property="og:url" content="${h(canonical)}">
   <link rel="stylesheet" href="/styles.css"><script type="application/ld+json">${schemaText(schema)}</script>
   <script src="/recipe-tools.js" defer></script>
@@ -100,8 +108,9 @@ for (const r of recipes) {
   <main>
     <article class="section-wrap recipe-main">
       <div class="recipe-detail">
-        <div><p class="eyebrow">${h(r.category)}</p><h1>${title(r)}</h1><p>${h(r.subtitle)}</p>
+        <div><p class="eyebrow">${h(r.category)}</p><h1>${title(r)}</h1><p>${h(r.blurb)}</p>
         ${facts(r)}
+        <p class="recipe-note">Difficulty <span class="spice-value">${h(r.difficulty)}</span></p>
         <div class="recipe-actions"><button id="cook" class="button button-green" type="button">${r.action}</button>${product(r)}</div>
         <div class="recipe-actions">
           <a href="${h(shareUrl.href)}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
@@ -111,17 +120,23 @@ for (const r of recipes) {
         <label id="manual-recipe-link" hidden>Recipe link <input type="url" value="${h(canonical)}" readonly></label>
         <p class="recipe-note share-status" id="share-status" role="status"></p>
         <label class="recipe-language">Dish name <select id="dish-language"><option value="en">English</option><option value="ur-Latn">Roman Urdu</option></select></label></div>
-        <img src="/${h(r.image)}" alt="${h(r.imageAlt)}" width="640" height="480" fetchpriority="high">
+        <img src="/${h(r.image.src)}" alt="${h(r.image.alt)}" width="${r.image.width}" height="${r.image.height}" fetchpriority="high">
       </div>
       <div class="recipe-detail-content">
         <section aria-labelledby="ingredients-title"><h2 id="ingredients-title">Ingredients</h2>
-          <ul>${r.ingredients.map(x => `<li>${h(x)}</li>`).join('')}</ul>${allergen}
+          ${r.ingredients.map(group => `${group.title ? `<h3>${h(group.title)}</h3>` : ""}<ul>${group.items.map(x => `<li>${h(x)}</li>`).join("")}</ul>`).join("")}${allergen}
         </section>
         <section aria-labelledby="method-title"><h2 id="method-title">Method</h2>
           <ol>${r.steps.map((x, i) => `<li id="step-${i + 1}">${h(x)}</li>`).join('')}</ol>
         </section>
       </div>
       ${r.source?.startsWith('https://www.mjagrogroup.com/') ? `<p class="recipe-note"><a href="${h(r.source)}">View the MJ Agro recipe</a></p>` : ''}
+      ${[["Tip", r.tip], ["Chef’s note", r.chefNote], ["Serving", r.serving], ["Make ahead", r.makeAhead]].filter(([, text]) => text).map(([label, text]) => `<p><strong>${label}</strong> ${h(text)}</p>`).join("")}
+      ${r.relatedSlugs.length ? `<section aria-labelledby="related-title"><h2 id="related-title">Related recipes</h2><ul class="link-list">${r.relatedSlugs.map(slug => {
+        const related = recipesBySlug.get(slug);
+        if (!related) throw new Error(`Unknown related recipe: ${slug}`);
+        return `<li><a href="${related.url}">${title(related)}</a></li>`;
+      }).join("")}</ul></section>` : ""}
     </article>
     <dialog class="recipe-dialog" id="recipe-dialog" aria-labelledby="cook-title">
       <div class="dialog-shell">
@@ -146,14 +161,14 @@ for (const r of recipes) {
     </dialog>
   </main>
   <footer class="site-footer"><a href="/"><img src="/assets/tavaazo-logo.svg" alt="TAVAAZO"></a><span>© TAVAAZO · MJ Agro Group<br>EU strategic brand and distribution partner: ${partner}</span></footer>
-  <script type="application/json" id="cook-data">${schemaText({ingredients: r.ingredients, steps: r.steps, yield: parseInt(r.serves, 10)})}</script>
+  <script type="application/json" id="cook-data">${schemaText({ingredients: r.ingredientLines, steps: r.steps, yield: parseInt(r.serves, 10)})}</script>
 </body>
 </html>`;
   const directory = `dist/recipes/${r.slug}`;
   await mkdir(directory, { recursive: true });
   await Promise.all([
     writeFile(`${directory}/index.html`, html),
-    writeRecipePdf(`${directory}/recipe.pdf`, r, { canonical, blend: products[r.product], allergenText }),
+    writeRecipePdf(`${directory}/recipe.pdf`, r, { canonical, blend: r.product.name, allergenText }),
   ]);
 }
 await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', ...recipes.map(r => r.url)].map(url => `<url><loc>${h(origin + url)}</loc></url>`).join('\n')}\n</urlset>\n`);

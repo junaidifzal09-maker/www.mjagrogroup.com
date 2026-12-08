@@ -3,7 +3,8 @@ const filters = [...document.querySelectorAll('.filter')];
 const grid = document.querySelector('#recipe-grid');
 const search = document.querySelector('#recipe-search');
 const sort = document.querySelector('#recipe-sort');
-const vegetarian = document.querySelector('#vegetarian');
+const diet = document.querySelector('#recipe-diet');
+const dietNote = document.querySelector('#diet-note');
 const halal = document.querySelector('#halal');
 const quick = document.querySelector('#quick');
 const spice = document.querySelector('#spice');
@@ -11,7 +12,10 @@ const language = document.querySelector('#dish-language');
 let category = 'all';
 
 function normalise(value) {
-  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/\b(?:kebab|kabab)s?\b/g, 'kabab')
+    .replace(/\b(?:keema|kheema)\b/g, 'qeema')
+    .replace(/\bkorma\b/g, 'qorma');
 }
 
 const searchable = new Map(cards.map(card => [card, normalise(card.dataset.search)]));
@@ -20,7 +24,7 @@ function refresh() {
   const terms = normalise(search.value.trim()).split(/\s+/).filter(Boolean);
   const matched = cards.filter(card =>
     terms.every(term => searchable.get(card).includes(term)) &&
-    (!vegetarian.checked || card.dataset.vegetarian === 'true') &&
+    (!diet.value || card.dataset.dietTags.split(' ').includes(diet.value)) &&
     (!halal.checked || card.dataset.halal === 'ready') &&
     (!quick.checked || Number(card.dataset.total) < 30) &&
     (!spice.value || card.dataset.spice === spice.value));
@@ -46,14 +50,16 @@ function refresh() {
   document.querySelector('#recipe-status').textContent = `Showing ${visible.size} of ${cards.length} recipes`;
   document.querySelector('#empty-state').hidden = visible.size > 0;
   document.querySelector('#clear-search').hidden = !search.value.trim();
-  document.querySelector('#clear-filters').hidden = !(search.value.trim() || category !== 'all' || vegetarian.checked || halal.checked || quick.checked || spice.value);
+  document.querySelector('#clear-filters').hidden = !(search.value.trim() || category !== 'all' || diet.value || halal.checked || quick.checked || spice.value);
+  dietNote.hidden = !diet.value;
   document.querySelector('#halal-note').hidden = !halal.checked;
 }
 
 function clearFilters() {
   search.value = '';
   category = 'all';
-  vegetarian.checked = halal.checked = quick.checked = false;
+  diet.value = '';
+  halal.checked = quick.checked = false;
   spice.value = '';
   refresh();
   search.focus();
@@ -72,7 +78,7 @@ filters.forEach(button => button.addEventListener('click', () => {
   refresh();
 }));
 search.addEventListener('input', refresh);
-[sort, vegetarian, halal, quick, spice].forEach(input => input.addEventListener('change', refresh));
+[sort, diet, halal, quick, spice].forEach(input => input.addEventListener('change', refresh));
 document.querySelector('#clear-search').addEventListener('click', () => {
   search.value = '';
   refresh();

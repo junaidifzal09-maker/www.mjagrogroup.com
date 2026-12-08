@@ -22,15 +22,20 @@ export async function writeRecipePdf(path, recipe, { canonical, blend, allergenT
   pdf.font('Helvetica-Bold').fontSize(12).fillColor('#104637').text('TAVAAZO');
   pdf.moveDown(0.5).fontSize(26).text(recipe.title);
   pdf.moveDown(0.4).font('Helvetica').fontSize(11).fillColor('#151515');
-  paragraph(recipe.subtitle);
+  paragraph(recipe.blurb);
   pdf.moveDown(0.6);
   const yieldLabel = /^\d+$/.test(recipe.serves) ? 'Serves' : 'Makes';
-  paragraph(`Prep: ${recipe.prep}   Cook: ${recipe.cook}   ${yieldLabel}: ${recipe.serves}   Spice: ${recipe.spice}`);
+  const cookTime = recipe.cookDisplay || `${recipe.cookMinutes} min`;
+  const waitTime = recipe.waitMinutes ? `   Wait: ${recipe.waitMinutes} min` : '';
+  paragraph(`Prep: ${recipe.prepMinutes} min   Cook: ${cookTime}${waitTime}   ${yieldLabel}: ${recipe.serves}   Spice: ${recipe.heat}`);
   paragraph(`With TAVAAZO ${blend}`);
   pdf.moveDown(0.8);
 
   heading('Ingredients');
-  for (const ingredient of recipe.ingredients) paragraph(`• ${ingredient}`);
+  for (const group of recipe.ingredients) {
+    if (group.title) paragraph(group.title);
+    for (const ingredient of group.items) paragraph(`• ${ingredient}`);
+  }
   pdf.moveDown(0.8);
   heading('Method');
   for (const [index, step] of recipe.steps.entries()) {

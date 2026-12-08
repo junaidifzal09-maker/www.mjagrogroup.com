@@ -1,26 +1,48 @@
 {
   "biryani": {
+    "slug": "chicken-biryani",
     "title": "Pakistani chicken biryani",
-    "category": "RICE & BIRYANI",
-    "subtitle": "Layered basmati rice, tender chicken and a fragrant TAVAAZO masala.",
-    "image": "assets/chicken-biryani.webp",
-    "imageAlt": "Pakistani chicken biryani, ready for the table",
-    "prep": "25 min",
-    "cook": "55 min",
+    "seoTitle": "Pakistani chicken biryani recipe",
+    "metaDescription": "Layered basmati rice, tender chicken and a fragrant TAVAAZO masala.",
+    "category": "rice",
+    "blurb": "Layered basmati rice, tender chicken and a fragrant TAVAAZO masala.",
+    "urdu": "Murgh biryani",
+    "product": {
+      "name": "Biryani Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/biryani-masala/"
+    },
+    "image": {
+      "src": "assets/chicken-biryani.webp",
+      "alt": "Pakistani chicken biryani, ready for the table",
+      "width": 1400,
+      "height": 933
+    },
+    "prepMinutes": 25,
+    "cookMinutes": 55,
+    "waitMinutes": 30,
+    "waitNote": "soaking",
+    "cookDisplay": "55 min",
     "serves": "6",
-    "source": "https://www.mjagrogroup.com/recipes/chicken-biryani/",
+    "difficulty": "Intermediate",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "Milk",
     "ingredients": [
-      "750g bone-in chicken pieces",
-      "500g basmati rice, rinsed and soaked for 30 minutes",
-      "1 packet TAVAAZO Biryani Masala",
-      "250g plain yoghurt",
-      "3 medium onions, thinly sliced",
-      "3 medium tomatoes, chopped",
-      "2 tablespoons TAVAAZO Ginger Garlic Paste",
-      "120ml cooking oil",
-      "1 lemon, sliced",
-      "Fresh mint and coriander",
-      "Optional: saffron or yellow food colour mixed with 3 tablespoons warm milk"
+      {
+        "items": [
+          "750g bone-in chicken pieces",
+          "500g basmati rice, rinsed and soaked for 30 minutes",
+          "1 packet TAVAAZO Biryani Masala",
+          "250g plain yoghurt",
+          "3 medium onions, thinly sliced",
+          "3 medium tomatoes, chopped",
+          "2 tablespoons TAVAAZO Ginger Garlic Paste",
+          "120ml cooking oil",
+          "1 lemon, sliced",
+          "Fresh mint and coriander",
+          "Optional: saffron or yellow food colour mixed with 3 tablespoons warm milk"
+        ]
+      }
     ],
     "steps": [
       "Heat the oil in a heavy pot and fry the sliced onions until deep golden. Reserve one-third for layering.",
@@ -30,27 +52,73 @@
       "Spread half the rice over the chicken. Add mint, coriander, lemon and some reserved fried onion, then cover with the remaining rice.",
       "Drizzle over the saffron milk, top with the remaining fried onion and cover tightly.",
       "Steam on very low heat for 15–20 minutes. Rest for 5 minutes, then gently fold the layers and serve."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "pakistani chicken biryani recipe",
+      "secondary": [
+        "pakistani",
+        "chicken",
+        "basmati"
+      ],
+      "aliases": [
+        "Murgh biryani"
+      ]
+    },
+    "relatedSlugs": [
+      "hyderabadi-dum-biryani",
+      "sindhi-biryani",
+      "yakhni-pulao"
+    ],
+    "collections": [
+      "Eid"
+    ],
+    "source": "https://www.mjagrogroup.com/recipes/chicken-biryani/"
   },
   "tikka": {
+    "slug": "chicken-tikka-boti",
     "title": "Chicken tikka boti",
-    "category": "GRILL & BBQ",
-    "subtitle": "A yoghurt marinade, TAVAAZO Tikka Boti Masala and a smoky finish.",
-    "image": "assets/chicken-tikka-boti.webp",
-    "imageAlt": "Smoky chicken tikka boti",
-    "prep": "20 min + 2 hr marinating",
-    "cook": "18 min",
+    "seoTitle": "Chicken tikka boti recipe",
+    "metaDescription": "A yoghurt marinade, TAVAAZO Tikka Boti Masala and a smoky finish.",
+    "category": "grill",
+    "blurb": "A yoghurt marinade, TAVAAZO Tikka Boti Masala and a smoky finish.",
+    "urdu": "Murgh tikka boti",
+    "product": {
+      "name": "Tikka Boti Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/tikka-boti-masala/"
+    },
+    "image": {
+      "src": "assets/chicken-tikka-boti.webp",
+      "alt": "Smoky chicken tikka boti",
+      "width": 1400,
+      "height": 933
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "waitMinutes": 120,
+    "waitNote": "marinating",
+    "cookDisplay": "18 min",
     "serves": "4",
-    "source": "https://www.mjagrogroup.com/recipes/chicken-tikka-boti/",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "Milk; wheat if served with naan",
     "ingredients": [
-      "700g boneless chicken thigh, cut into 4cm cubes",
-      "1 packet TAVAAZO Tikka Boti Masala",
-      "150g plain yoghurt",
-      "1 tablespoon TAVAAZO Ginger Garlic Paste",
-      "2 tablespoons lemon juice",
-      "2 tablespoons cooking oil",
-      "1 red onion and 1 green pepper, cut into chunks",
-      "Lemon wedges, onion rings and mint chutney to serve"
+      {
+        "items": [
+          "700g boneless chicken thigh, cut into 4cm cubes",
+          "1 packet TAVAAZO Tikka Boti Masala",
+          "150g plain yoghurt",
+          "1 tablespoon TAVAAZO Ginger Garlic Paste",
+          "2 tablespoons lemon juice",
+          "2 tablespoons cooking oil",
+          "1 red onion and 1 green pepper, cut into chunks",
+          "Lemon wedges, onion rings and mint chutney to serve"
+        ]
+      }
     ],
     "steps": [
       "Mix the TAVAAZO Tikka Boti Masala with yoghurt, ginger garlic paste, lemon juice and oil.",
@@ -59,29 +127,68 @@
       "Barbecue over medium-high heat, turning regularly, for 14–18 minutes until lightly charred and cooked through.",
       "For oven cooking, place on a rack over a lined tray and cook at 220°C for 16–20 minutes, turning once. Finish briefly under the grill for colour.",
       "Rest for 3 minutes and serve with lemon, onion rings, naan and mint chutney."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "chicken tikka boti recipe",
+      "secondary": [],
+      "aliases": [
+        "Murgh tikka boti"
+      ]
+    },
+    "relatedSlugs": [
+      "tandoori-chicken",
+      "seekh-kabab"
+    ],
+    "collections": [],
+    "source": "https://www.mjagrogroup.com/recipes/chicken-tikka-boti/"
   },
   "chapli": {
+    "slug": "chapli-kabab",
     "title": "Pakistani chapli kabab",
-    "category": "SMALL PLATES",
-    "subtitle": "Crisp-edged, juicy kababs with fresh herbs and TAVAAZO Chapli Kabab Masala.",
-    "image": "assets/chapli-kabab.webp",
-    "imageAlt": "Pakistani chapli kabab with crisp edges",
-    "prep": "25 min + 20 min chilling",
-    "cook": "20 min",
+    "seoTitle": "Pakistani chapli kabab (kebab) recipe",
+    "metaDescription": "Crisp-edged, juicy kababs with fresh herbs and TAVAAZO Chapli Kabab Masala.",
+    "category": "small-plates",
+    "blurb": "Crisp-edged, juicy kababs with fresh herbs and TAVAAZO Chapli Kabab Masala.",
+    "urdu": "Chapli kabab",
+    "product": {
+      "name": "Chapli Kabab Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/chapli-kabab-masala/"
+    },
+    "image": {
+      "src": "assets/chapli-kabab.webp",
+      "alt": "Pakistani chapli kabab with crisp edges",
+      "width": 1400,
+      "height": 933
+    },
+    "prepMinutes": 25,
+    "cookMinutes": 20,
+    "waitMinutes": 20,
+    "waitNote": "chilling",
+    "cookDisplay": "20 min",
     "serves": "5",
-    "source": "https://www.mjagrogroup.com/recipes/chapli-kabab/",
+    "difficulty": "Intermediate",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "Egg; wheat if served with naan",
     "ingredients": [
-      "750g minced beef with approximately 20% fat",
-      "1 packet TAVAAZO Chapli Kabab Masala",
-      "1 medium onion, finely chopped and squeezed dry",
-      "2 medium tomatoes, deseeded and finely chopped",
-      "1 egg",
-      "4 tablespoons maize flour or gram flour",
-      "2 green chillies, finely chopped",
-      "Fresh coriander, chopped",
-      "Cooking oil for shallow frying",
-      "Lemon wedges and mint chutney to serve"
+      {
+        "items": [
+          "750g minced beef with approximately 20% fat",
+          "1 packet TAVAAZO Chapli Kabab Masala",
+          "1 medium onion, finely chopped and squeezed dry",
+          "2 medium tomatoes, deseeded and finely chopped",
+          "1 egg",
+          "4 tablespoons maize flour or gram flour",
+          "2 green chillies, finely chopped",
+          "Fresh coriander, chopped",
+          "Cooking oil for shallow frying",
+          "Lemon wedges and mint chutney to serve"
+        ]
+      }
     ],
     "steps": [
       "Combine the minced beef, TAVAAZO Chapli Kabab Masala, onion, one chopped tomato, egg, flour, green chillies and coriander.",
@@ -90,38 +197,82 @@
       "Heat a shallow layer of oil in a heavy frying pan over medium heat.",
       "Cook the kababs in batches for 4–5 minutes per side until browned, crisp at the edges and cooked through.",
       "Drain briefly and serve hot with naan, onion, lemon and mint chutney."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "pakistani chapli kabab recipe",
+      "secondary": [
+        "chapli",
+        "kebab",
+        "patty"
+      ],
+      "aliases": [
+        "Pakistani chapli kebab",
+        "Chapli kabab"
+      ]
+    },
+    "relatedSlugs": [
+      "aloo-chaat",
+      "tandoori-chicken-pizza",
+      "samosa-spring-rolls"
+    ],
+    "collections": [],
+    "source": "https://www.mjagrogroup.com/recipes/chapli-kabab/"
   },
   "hyderabadi": {
+    "slug": "hyderabadi-dum-biryani",
     "title": "Hyderabadi dum biryani",
-    "category": "RICE & BIRYANI",
-    "subtitle": "Marinated chicken and saffron rice sealed together for the classic dum finish.",
-    "image": "assets/hyderabadi-dum-biryani.webp",
-    "imageAlt": "Hyderabadi dum biryani with saffron rice and fried onions",
-    "prep": "45 min + 2 hr marinating",
-    "cook": "1 hr 20 min",
+    "seoTitle": "Hyderabadi dum biryani recipe",
+    "metaDescription": "Marinated chicken and saffron rice sealed together for the classic dum finish.",
+    "category": "rice",
+    "blurb": "Marinated chicken and saffron rice sealed together for the classic dum finish.",
+    "urdu": "Hyderabadi dum biryani",
+    "product": {
+      "name": "Biryani Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/biryani-masala/"
+    },
+    "image": {
+      "src": "assets/hyderabadi-dum-biryani.webp",
+      "alt": "Hyderabadi dum biryani with saffron rice and fried onions",
+      "width": 621,
+      "height": 621
+    },
+    "prepMinutes": 45,
+    "cookMinutes": 80,
+    "waitMinutes": 120,
+    "waitNote": "marinating",
+    "cookDisplay": "1 hr 20 min",
     "serves": "6",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Advanced",
+    "heat": "hot",
+    "dietTags": [],
+    "allergens": "Milk",
     "ingredients": [
-      "800g bone-in chicken pieces",
-      "200g full-fat yoghurt, whisked smooth",
-      "2½ tbsp TAVAAZO Biryani Masala",
-      "1 tbsp ginger-garlic paste",
-      "2 tsp red chilli powder",
-      "1 tsp salt",
-      "2 tbsp fried onions (barista)",
-      "500g basmati rice, soaked 30 minutes",
-      "2 bay leaves",
-      "4 cloves",
-      "2 black cardamom",
-      "1 tsp salt and water to boil",
-      "4 tbsp ghee",
-      "1 large onion, thinly sliced and fried crisp",
-      "Fresh mint and coriander",
-      "Pinch of saffron dissolved in 3 tbsp warm milk",
-      "2 tbsp rose water",
-      "2 tbsp kewra water"
+      {
+        "items": [
+          "800g bone-in chicken pieces",
+          "200g full-fat yoghurt, whisked smooth",
+          "2½ tbsp TAVAAZO Biryani Masala",
+          "1 tbsp ginger-garlic paste",
+          "2 tsp red chilli powder",
+          "1 tsp salt",
+          "2 tbsp fried onions (barista)",
+          "500g basmati rice, soaked 30 minutes",
+          "2 bay leaves",
+          "4 cloves",
+          "2 black cardamom",
+          "1 tsp salt and water to boil",
+          "4 tbsp ghee",
+          "1 large onion, thinly sliced and fried crisp",
+          "Fresh mint and coriander",
+          "Pinch of saffron dissolved in 3 tbsp warm milk",
+          "2 tbsp rose water",
+          "2 tbsp kewra water"
+        ]
+      }
     ],
     "steps": [
       "Combine all marinade ingredients with the chicken. Toss well, cover, and refrigerate for a minimum of 2 hours, ideally overnight.",
@@ -131,38 +282,75 @@
       "Add the remaining rice in a second layer. Top with remaining onions, herbs, saffron milk, rose water, and kewra water. Dot the surface with remaining ghee.",
       "Seal the pot lid tightly with a rope of wet dough or aluminium foil. Cook on high heat for 5 minutes, then reduce to the lowest possible flame and cook for a further 35–40 minutes.",
       "Allow the pot to rest sealed for 15 minutes off the heat before opening. Mix gently from the base with a flat spatula, incorporating the layers. Serve immediately."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "hyderabadi dum biryani recipe",
+      "secondary": [],
+      "aliases": []
+    },
+    "relatedSlugs": [
+      "chicken-biryani",
+      "sindhi-biryani",
+      "yakhni-pulao"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "sindhi": {
+    "slug": "sindhi-biryani",
     "title": "Sindhi biryani",
-    "category": "RICE & BIRYANI",
-    "subtitle": "A tangy layered biryani with dried plums, green chillies and fragrant rice.",
-    "image": "assets/sindhi-biryani.webp",
-    "imageAlt": "Sindhi biryani with dried plums and green chillies",
-    "prep": "30 min",
-    "cook": "1 hr 10 min",
+    "seoTitle": "Sindhi biryani recipe",
+    "metaDescription": "A tangy layered biryani with dried plums, green chillies and fragrant rice.",
+    "category": "rice",
+    "blurb": "A tangy layered biryani with dried plums, green chillies and fragrant rice.",
+    "urdu": "Sindhi biryani",
+    "product": {
+      "name": "Sindhi Biryani Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/sindhi-biryani-masala/"
+    },
+    "image": {
+      "src": "assets/sindhi-biryani.webp",
+      "alt": "Sindhi biryani with dried plums and green chillies",
+      "width": 438,
+      "height": 438
+    },
+    "prepMinutes": 30,
+    "cookMinutes": 70,
+    "waitMinutes": 30,
+    "waitNote": "soaking",
+    "cookDisplay": "1 hr 10 min",
     "serves": "6",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Intermediate",
+    "heat": "hot",
+    "dietTags": [],
+    "allergens": "Milk",
     "ingredients": [
-      "800g bone-in chicken or mutton",
-      "3 medium tomatoes, chopped",
-      "250g yoghurt",
-      "2 tbsp TAVAAZO Sindhi Biryani Masala",
-      "1 tbsp ginger-garlic paste",
-      "2 tsp red chilli powder",
-      "1 tsp turmeric",
-      "6–8 whole dried plums (alu bukhara)",
-      "4 green chillies, slit",
-      "3 tbsp oil",
-      "1 large onion, sliced thin and fried crisp",
-      "Salt to taste",
-      "500g basmati rice, soaked 30 minutes",
-      "1 tsp salt",
-      "Bay leaf, cloves and black cardamom",
-      "Fresh mint and coriander",
-      "Saffron milk",
-      "2 tbsp ghee"
+      {
+        "items": [
+          "800g bone-in chicken or mutton",
+          "3 medium tomatoes, chopped",
+          "250g yoghurt",
+          "2 tbsp TAVAAZO Sindhi Biryani Masala",
+          "1 tbsp ginger-garlic paste",
+          "2 tsp red chilli powder",
+          "1 tsp turmeric",
+          "6–8 whole dried plums (alu bukhara)",
+          "4 green chillies, slit",
+          "3 tbsp oil",
+          "1 large onion, sliced thin and fried crisp",
+          "Salt to taste",
+          "500g basmati rice, soaked 30 minutes",
+          "1 tsp salt",
+          "Bay leaf, cloves and black cardamom",
+          "Fresh mint and coriander",
+          "Saffron milk",
+          "2 tbsp ghee"
+        ]
+      }
     ],
     "steps": [
       "Heat oil in a heavy pot. Fry the sliced onion until golden and remove half for garnish.",
@@ -172,36 +360,73 @@
       "Parboil soaked rice in salted water with whole spices to 70% doneness. Drain.",
       "Layer parboiled rice over the masala. Add reserved fried onions, mint, coriander, and saffron milk. Dot with ghee and seal. Dum on low heat 30 minutes.",
       "Rest 10 minutes sealed before opening. Plate carefully to show the layering."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "sindhi biryani recipe",
+      "secondary": [],
+      "aliases": []
+    },
+    "relatedSlugs": [
+      "chicken-biryani",
+      "hyderabadi-dum-biryani",
+      "yakhni-pulao"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "yakhni": {
+    "slug": "yakhni-pulao",
     "title": "Yakhni pulao",
-    "category": "RICE & PULAO",
-    "subtitle": "Tender meat and fragrant basmati rice cooked in a gently spiced stock.",
-    "image": "assets/yakhni-pulao.webp",
-    "imageAlt": "Yakhni pulao with tender meat and basmati rice",
-    "prep": "20 min",
-    "cook": "1 hr 30 min",
+    "seoTitle": "Yakhni pulao recipe",
+    "metaDescription": "Tender meat and fragrant basmati rice cooked in a gently spiced stock.",
+    "category": "rice",
+    "blurb": "Tender meat and fragrant basmati rice cooked in a gently spiced stock.",
+    "urdu": "Yakhni pulao",
+    "product": {
+      "name": "Yakhni Pulao Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/yakhni-pulao-masala/"
+    },
+    "image": {
+      "src": "assets/yakhni-pulao.webp",
+      "alt": "Yakhni pulao with tender meat and basmati rice",
+      "width": 621,
+      "height": 621
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 90,
+    "waitMinutes": 30,
+    "waitNote": "soaking",
+    "cookDisplay": "1 hr 30 min",
     "serves": "6",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Intermediate",
+    "heat": "mild",
+    "dietTags": [],
+    "allergens": "Milk if using ghee",
     "ingredients": [
-      "800g bone-in mutton or chicken",
-      "2 litres water",
-      "1½ tbsp TAVAAZO Yakhni Pulao Masala",
-      "1 large onion, halved",
-      "1 head garlic, halved horizontally",
-      "5cm fresh ginger",
-      "2 bay leaves",
-      "1 tsp whole peppercorns",
-      "Salt",
-      "500g basmati rice, soaked 30 minutes",
-      "3 tbsp ghee",
-      "1 large onion, sliced",
-      "3 green cardamom pods",
-      "2 cloves",
-      "1 cinnamon stick",
-      "Salt to taste"
+      {
+        "items": [
+          "800g bone-in mutton or chicken",
+          "2 litres water",
+          "1½ tbsp TAVAAZO Yakhni Pulao Masala",
+          "1 large onion, halved",
+          "1 head garlic, halved horizontally",
+          "5cm fresh ginger",
+          "2 bay leaves",
+          "1 tsp whole peppercorns",
+          "Salt",
+          "500g basmati rice, soaked 30 minutes",
+          "3 tbsp ghee",
+          "1 large onion, sliced",
+          "3 green cardamom pods",
+          "2 cloves",
+          "1 cinnamon stick",
+          "Salt to taste"
+        ]
+      }
     ],
     "steps": [
       "Place meat, water, TAVAAZO Yakhni Pulao Masala, halved onion, garlic, ginger, bay leaves, peppercorns, and salt in a large pot. Bring to a boil.",
@@ -211,32 +436,69 @@
       "Add drained rice and stir gently to coat in ghee for 2 minutes.",
       "Pour in the measured yakhni. Bring to a boil, then reduce heat to very low, cover tightly, and cook 18–20 minutes.",
       "Fold the reserved meat pieces through the cooked rice. Cover and allow to steam for 5 more minutes before serving."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "yakhni pulao recipe",
+      "secondary": [],
+      "aliases": []
+    },
+    "relatedSlugs": [
+      "chicken-biryani",
+      "hyderabadi-dum-biryani",
+      "sindhi-biryani"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "chicken-qorma": {
+    "slug": "chicken-qorma",
     "title": "Chicken qorma",
-    "category": "CURRIES & COMFORT",
-    "subtitle": "Golden onions, yoghurt and warm spices build a deep, silky gravy.",
-    "image": "assets/chicken-qorma.webp",
-    "imageAlt": "Chicken qorma in a rich golden yoghurt and onion gravy",
-    "prep": "20 min",
-    "cook": "50 min",
+    "seoTitle": "Chicken qorma (korma) recipe",
+    "metaDescription": "Golden onions, yoghurt and warm spices build a deep, silky gravy.",
+    "category": "curries",
+    "blurb": "Golden onions, yoghurt and warm spices build a deep, silky gravy.",
+    "urdu": "Murgh qorma",
+    "product": {
+      "name": "Qorma Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/qorma-masala/"
+    },
+    "image": {
+      "src": "assets/chicken-qorma.webp",
+      "alt": "Chicken qorma in a rich golden yoghurt and onion gravy",
+      "width": 438,
+      "height": 438
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 50,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "50 min",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "Milk",
     "ingredients": [
-      "800g bone-in chicken pieces",
-      "250g full-fat yoghurt, whisked",
-      "2½ tbsp TAVAAZO Qorma Masala",
-      "2 large onions, finely sliced",
-      "4 tbsp oil or ghee",
-      "1 tbsp ginger-garlic paste",
-      "1 tsp red chilli powder",
-      "½ tsp turmeric",
-      "Salt to taste",
-      "2 tbsp fried onions",
-      "1 tsp kewra water (optional)",
-      "Fresh coriander to garnish"
+      {
+        "items": [
+          "800g bone-in chicken pieces",
+          "250g full-fat yoghurt, whisked",
+          "2½ tbsp TAVAAZO Qorma Masala",
+          "2 large onions, finely sliced",
+          "4 tbsp oil or ghee",
+          "1 tbsp ginger-garlic paste",
+          "1 tsp red chilli powder",
+          "½ tsp turmeric",
+          "Salt to taste",
+          "2 tbsp fried onions",
+          "1 tsp kewra water (optional)",
+          "Fresh coriander to garnish"
+        ]
+      }
     ],
     "steps": [
       "Heat oil in a heavy pot. Fry sliced onions over medium heat, stirring regularly, until deep golden brown — 20–25 minutes. This is the foundation of qorma colour and depth. Do not rush.",
@@ -245,35 +507,75 @@
       "Add chicken pieces. Stir to coat. Cook over medium heat for 10 minutes, turning occasionally, until chicken changes colour throughout.",
       "Add 100ml water. Cover and cook 25–30 minutes on low heat until chicken is completely tender and oil rises to the surface.",
       "Finish with fried onions and kewra water if using. Garnish with fresh coriander and serve."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "chicken qorma recipe",
+      "secondary": [],
+      "aliases": [
+        "Chicken korma",
+        "Murgh qorma"
+      ]
+    },
+    "relatedSlugs": [
+      "mutton-shahi-qorma",
+      "peshawari-karahi",
+      "white-karahi"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "shahi-qorma": {
+    "slug": "mutton-shahi-qorma",
     "title": "Mutton shahi qorma",
-    "category": "CURRIES & COMFORT",
-    "subtitle": "A celebratory mutton qorma finished with cashew, cream and saffron.",
-    "image": "assets/mutton-shahi-qorma.webp",
-    "imageAlt": "Mutton shahi qorma with saffron and creamy cashew gravy",
-    "prep": "30 min",
-    "cook": "1 hr 30 min",
+    "seoTitle": "Mutton shahi qorma (korma) recipe",
+    "metaDescription": "A celebratory mutton qorma finished with cashew, cream and saffron.",
+    "category": "curries",
+    "blurb": "A celebratory mutton qorma finished with cashew, cream and saffron.",
+    "urdu": "Shahi gosht qorma",
+    "product": {
+      "name": "Qorma Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/qorma-masala/"
+    },
+    "image": {
+      "src": "assets/mutton-shahi-qorma.webp",
+      "alt": "Mutton shahi qorma with saffron and creamy cashew gravy",
+      "width": 621,
+      "height": 621
+    },
+    "prepMinutes": 30,
+    "cookMinutes": 90,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "1 hr 30 min",
     "serves": "6",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Intermediate",
+    "heat": "mild",
+    "dietTags": [],
+    "allergens": "Milk and cashew nuts",
     "ingredients": [
-      "1kg bone-in mutton shoulder, cut into large pieces",
-      "300g yoghurt, whisked",
-      "3 tbsp TAVAAZO Qorma Masala",
-      "3 large onions, thinly sliced and fried until deep golden",
-      "4 tbsp ghee",
-      "1 tbsp ginger paste",
-      "1 tbsp garlic paste",
-      "2 tsp red chilli powder",
-      "½ tsp turmeric",
-      "Salt",
-      "50g raw cashews, soaked and blended with 100ml water to a smooth paste",
-      "4 tbsp double cream",
-      "½ tsp saffron steeped in 2 tbsp warm milk",
-      "1 tsp rose water",
-      "1 tsp kewra water"
+      {
+        "items": [
+          "1kg bone-in mutton shoulder, cut into large pieces",
+          "300g yoghurt, whisked",
+          "3 tbsp TAVAAZO Qorma Masala",
+          "3 large onions, thinly sliced and fried until deep golden",
+          "4 tbsp ghee",
+          "1 tbsp ginger paste",
+          "1 tbsp garlic paste",
+          "2 tsp red chilli powder",
+          "½ tsp turmeric",
+          "Salt",
+          "50g raw cashews, soaked and blended with 100ml water to a smooth paste",
+          "4 tbsp double cream",
+          "½ tsp saffron steeped in 2 tbsp warm milk",
+          "1 tsp rose water",
+          "1 tsp kewra water"
+        ]
+      }
     ],
     "steps": [
       "Blend the fried onions into a smooth paste with 2 tbsp water. Set aside.",
@@ -284,30 +586,72 @@
       "Add mutton pieces. Seal over high heat 5 minutes. Reduce heat, cover, and cook 50–60 minutes until mutton is very tender.",
       "Stir in cashew paste and cream. Simmer uncovered for 10 minutes until gravy thickens.",
       "Finish with saffron milk, rose water, and kewra water. Taste and adjust salt."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "mutton shahi qorma recipe",
+      "secondary": [],
+      "aliases": [
+        "Mutton shahi korma",
+        "Shahi gosht qorma"
+      ]
+    },
+    "relatedSlugs": [
+      "chicken-qorma",
+      "peshawari-karahi",
+      "white-karahi"
+    ],
+    "collections": [
+      "Eid"
+    ],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "peshawari-karahi": {
+    "slug": "peshawari-karahi",
     "title": "Peshawari karahi",
-    "category": "CURRIES & KARAHI",
-    "subtitle": "High-heat seared meat, ripe tomatoes, green chillies and fresh ginger.",
-    "image": "assets/peshawari-karahi.webp",
-    "imageAlt": "Peshawari karahi with tomato masala, green chillies and ginger",
-    "prep": "15 min",
-    "cook": "35 min",
+    "seoTitle": "Peshawari karahi recipe",
+    "metaDescription": "High-heat seared meat, ripe tomatoes, green chillies and fresh ginger.",
+    "category": "curries",
+    "blurb": "High-heat seared meat, ripe tomatoes, green chillies and fresh ginger.",
+    "urdu": "Peshawari karahi",
+    "product": {
+      "name": "Peshawari Karahi Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/peshawari-karahi-masala/"
+    },
+    "image": {
+      "src": "assets/peshawari-karahi.webp",
+      "alt": "Peshawari karahi with tomato masala, green chillies and ginger",
+      "width": 438,
+      "height": 438
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "35 min",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Easy",
+    "heat": "hot",
+    "dietTags": [],
+    "allergens": "No listed priority allergen in the fresh ingredients",
     "ingredients": [
-      "800g bone-in chicken or mutton, curry-cut",
-      "4 medium tomatoes, roughly chopped",
-      "2½ tbsp TAVAAZO Peshawari Karahi Masala",
-      "4 tbsp oil",
-      "1 tbsp ginger-garlic paste",
-      "5cm fresh ginger, julienned (for finishing)",
-      "4–6 green chillies, slit",
-      "1 tsp red chilli powder",
-      "Salt to taste",
-      "Fresh coriander and julienned ginger to garnish"
+      {
+        "items": [
+          "800g bone-in chicken or mutton, curry-cut",
+          "4 medium tomatoes, roughly chopped",
+          "2½ tbsp TAVAAZO Peshawari Karahi Masala",
+          "4 tbsp oil",
+          "1 tbsp ginger-garlic paste",
+          "5cm fresh ginger, julienned (for finishing)",
+          "4–6 green chillies, slit",
+          "1 tsp red chilli powder",
+          "Salt to taste",
+          "Fresh coriander and julienned ginger to garnish"
+        ]
+      }
     ],
     "steps": [
       "Heat oil in a wok or karahi over high heat. Add ginger-garlic paste and cook 1 minute until fragrant.",
@@ -317,30 +661,67 @@
       "Add green chillies and salt. Continue cooking until oil separates and floats on the surface — about 5 more minutes.",
       "Reduce heat to medium. Add julienned ginger and half the fresh coriander. Stir through.",
       "Serve directly from the karahi, garnished with remaining coriander, more fresh ginger, and whole green chillies."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "peshawari karahi recipe",
+      "secondary": [],
+      "aliases": []
+    },
+    "relatedSlugs": [
+      "chicken-qorma",
+      "mutton-shahi-qorma",
+      "white-karahi"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "white-karahi": {
+    "slug": "white-karahi",
     "title": "White karahi",
-    "category": "CURRIES & KARAHI",
-    "subtitle": "A mild, creamy karahi with yoghurt, white pepper, chilli and fresh ginger.",
-    "image": "assets/white-karahi.webp",
-    "imageAlt": "White karahi chicken in a pale cream sauce with green chilli and ginger",
-    "prep": "20 min",
-    "cook": "40 min",
+    "seoTitle": "White karahi recipe",
+    "metaDescription": "A mild, creamy karahi with yoghurt, white pepper, chilli and fresh ginger.",
+    "category": "curries",
+    "blurb": "A mild, creamy karahi with yoghurt, white pepper, chilli and fresh ginger.",
+    "urdu": "Safed karahi",
+    "product": {
+      "name": "Peshawari Karahi Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/peshawari-karahi-masala/"
+    },
+    "image": {
+      "src": "assets/white-karahi.webp",
+      "alt": "White karahi chicken in a pale cream sauce with green chilli and ginger",
+      "width": 621,
+      "height": 621
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "40 min",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Easy",
+    "heat": "mild",
+    "dietTags": [],
+    "allergens": "Milk",
     "ingredients": [
-      "800g bone-in chicken",
-      "200g yoghurt, whisked",
-      "150ml single cream",
-      "2 tbsp TAVAAZO Peshawari Karahi Masala",
-      "4 tbsp oil",
-      "1 tbsp ginger-garlic paste",
-      "4 green chillies, slit",
-      "5cm ginger, julienned",
-      "1 tsp white pepper",
-      "Salt to taste"
+      {
+        "items": [
+          "800g bone-in chicken",
+          "200g yoghurt, whisked",
+          "150ml single cream",
+          "2 tbsp TAVAAZO Peshawari Karahi Masala",
+          "4 tbsp oil",
+          "1 tbsp ginger-garlic paste",
+          "4 green chillies, slit",
+          "5cm ginger, julienned",
+          "1 tsp white pepper",
+          "Salt to taste"
+        ]
+      }
     ],
     "steps": [
       "Heat oil in a wok over high heat. Add ginger-garlic paste and cook 1 minute.",
@@ -350,30 +731,69 @@
       "Add green chillies and half the ginger. Cover and cook 20–25 minutes until chicken is completely tender.",
       "Stir in cream and cook uncovered for 5 minutes until sauce coats the meat.",
       "Garnish with remaining julienned ginger and serve immediately."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "white karahi recipe",
+      "secondary": [],
+      "aliases": [
+        "Safed karahi"
+      ]
+    },
+    "relatedSlugs": [
+      "chicken-qorma",
+      "mutton-shahi-qorma",
+      "peshawari-karahi"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "chicken-curry": {
+    "slug": "chicken-curry",
     "title": "Classic chicken curry",
-    "category": "CURRIES & KARAHI",
-    "subtitle": "Pakistani home-style chicken curry with onions, tomatoes and fresh coriander.",
-    "image": "assets/chicken-curry.webp",
-    "imageAlt": "Bone-in chicken in a golden onion and tomato gravy",
-    "prep": "15 min",
-    "cook": "About 1 hr",
+    "seoTitle": "Classic chicken curry recipe",
+    "metaDescription": "Pakistani home-style chicken curry with onions, tomatoes and fresh coriander.",
+    "category": "curries",
+    "blurb": "Pakistani home-style chicken curry with onions, tomatoes and fresh coriander.",
+    "urdu": "Murgh ka salan",
+    "product": {
+      "name": "Karahi Fry Ghosht Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/karahi-fry-ghosht-masala/"
+    },
+    "image": {
+      "src": "assets/chicken-curry.webp",
+      "alt": "Bone-in chicken in a golden onion and tomato gravy",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 60,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "About 1 hr",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "No listed priority allergen in the fresh ingredients",
     "ingredients": [
-      "800g bone-in chicken, curry cut",
-      "2 medium onions, finely diced",
-      "3 medium tomatoes, chopped",
-      "2½ tbsp TAVAAZO Karahi Fry Ghosht Masala",
-      "3 tbsp oil",
-      "1 tbsp ginger-garlic paste",
-      "1 tsp red chilli powder",
-      "½ tsp turmeric",
-      "Salt",
-      "Fresh coriander to garnish"
+      {
+        "items": [
+          "800g bone-in chicken, curry cut",
+          "2 medium onions, finely diced",
+          "3 medium tomatoes, chopped",
+          "2½ tbsp TAVAAZO Karahi Fry Ghosht Masala",
+          "3 tbsp oil",
+          "1 tbsp ginger-garlic paste",
+          "1 tsp red chilli powder",
+          "½ tsp turmeric",
+          "Salt",
+          "Fresh coriander to garnish"
+        ]
+      }
     ],
     "steps": [
       "Heat the oil and brown the diced onions over medium heat for about 15 minutes. Stir in the ginger-garlic paste and cook for 2 minutes.",
@@ -382,31 +802,70 @@
       "Turn up the heat and sear the chicken for 5 minutes. Pour in 200 ml water.",
       "Cover and simmer over medium-low heat for about 25 minutes, until the chicken is cooked through and the gravy thickens.",
       "Season to taste and finish with fresh coriander."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "classic chicken curry recipe",
+      "secondary": [],
+      "aliases": [
+        "Murgh ka salan"
+      ]
+    },
+    "relatedSlugs": [
+      "chicken-qorma",
+      "mutton-shahi-qorma",
+      "peshawari-karahi"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "tandoori-chicken": {
+    "slug": "tandoori-chicken",
     "title": "Tandoori chicken",
-    "category": "GRILL & BBQ",
-    "subtitle": "Yoghurt-marinated chicken roasted and finished under the grill for a smoky char.",
-    "image": "assets/tandoori-chicken.webp",
-    "imageAlt": "Charred tandoori chicken pieces with onion and lime",
-    "prep": "15 min + 4 hr marinating",
-    "cook": "35 min",
+    "seoTitle": "Tandoori chicken recipe",
+    "metaDescription": "Yoghurt-marinated chicken roasted and finished under the grill for a smoky char.",
+    "category": "grill",
+    "blurb": "Yoghurt-marinated chicken roasted and finished under the grill for a smoky char.",
+    "urdu": "Tandoori murgh",
+    "product": {
+      "name": "Tandoori / BBQ Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/tandoori-bbq-masala/"
+    },
+    "image": {
+      "src": "assets/tandoori-chicken.webp",
+      "alt": "Charred tandoori chicken pieces with onion and lime",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "waitMinutes": 240,
+    "waitNote": "marinating",
+    "cookDisplay": "35 min",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Intermediate",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "Milk",
     "ingredients": [
-      "1 whole chicken, cut into 8 pieces (score meat deeply)",
-      "3 tbsp TAVAAZO Tandoori / BBQ Masala",
-      "200g thick yoghurt",
-      "1 tbsp ginger-garlic paste",
-      "2 tbsp oil",
-      "Juice of 1 lemon",
-      "Salt to taste",
-      "Sliced red onion",
-      "Lemon wedges",
-      "Fresh coriander",
-      "Mint chutney"
+      {
+        "items": [
+          "1 whole chicken, cut into 8 pieces (score meat deeply)",
+          "3 tbsp TAVAAZO Tandoori / BBQ Masala",
+          "200g thick yoghurt",
+          "1 tbsp ginger-garlic paste",
+          "2 tbsp oil",
+          "Juice of 1 lemon",
+          "Salt to taste",
+          "Sliced red onion",
+          "Lemon wedges",
+          "Fresh coriander",
+          "Mint chutney"
+        ]
+      }
     ],
     "steps": [
       "Score each chicken piece two or three times so the marinade reaches the meat.",
@@ -415,88 +874,211 @@
       "Heat the oven to 220°C, or 200°C fan. Place a rack over a foil-lined roasting tray.",
       "Roast the chicken on the rack for 25 minutes. Finish under the grill for 8–10 minutes until cooked through and lightly charred.",
       "Rest for 5 minutes. Serve with sliced onion, lemon, fresh coriander and mint chutney."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "tandoori chicken recipe",
+      "secondary": [],
+      "aliases": [
+        "Tandoori murgh"
+      ]
+    },
+    "relatedSlugs": [
+      "chicken-tikka-boti",
+      "seekh-kabab"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "mango-lassi": {
+    "slug": "mango-lassi",
     "title": "Mango lassi with chaat masala",
-    "category": "BRUNCH & DRINKS",
-    "subtitle": "Cold mango and yoghurt blended with a pinch of chaat masala for a tangy finish.",
-    "image": "assets/mango-lassi.webp",
-    "imageAlt": "Golden mango lassi with a light dusting of spice",
-    "prep": "5 min",
-    "cook": "0 min",
+    "seoTitle": "Mango lassi with chaat masala recipe",
+    "metaDescription": "Cold mango and yoghurt blended with a pinch of chaat masala for a tangy finish.",
+    "category": "brunch-drinks",
+    "blurb": "Cold mango and yoghurt blended with a pinch of chaat masala for a tangy finish.",
+    "urdu": "Aam ki lassi",
+    "product": {
+      "name": "Chaat Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/chaat-masala/"
+    },
+    "image": {
+      "src": "assets/mango-lassi.webp",
+      "alt": "Golden mango lassi with a light dusting of spice",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "0 min",
     "serves": "2",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Easy",
+    "heat": "mild",
+    "dietTags": [
+      "vegetarian"
+    ],
+    "allergens": "Milk",
     "ingredients": [
-      "200g ripe mango pulp (fresh or tinned)",
-      "300g natural yoghurt",
-      "150ml cold milk",
-      "2 tbsp sugar or honey",
-      "¼ tsp TAVAAZO Chaat Masala (plus extra for garnish)",
-      "Ice cubes"
+      {
+        "items": [
+          "200g ripe mango pulp (fresh or tinned)",
+          "300g natural yoghurt",
+          "150ml cold milk",
+          "2 tbsp sugar or honey",
+          "¼ tsp TAVAAZO Chaat Masala (plus extra for garnish)",
+          "Ice cubes"
+        ]
+      }
     ],
     "steps": [
       "Blend the chilled mango pulp, yoghurt, milk, sweetener, chaat masala and ice until smooth.",
       "Taste and adjust the sweetness.",
       "Pour into tall glasses and finish each with a pinch of chaat masala."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "mango lassi with chaat masala recipe",
+      "secondary": [],
+      "aliases": [
+        "Aam ki lassi"
+      ]
+    },
+    "relatedSlugs": [
+      "masala-shakshuka"
+    ],
+    "collections": [
+      "Ramadan"
+    ],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "seekh-kabab": {
+    "slug": "seekh-kabab",
     "title": "Seekh kabab",
-    "category": "GRILL & BBQ",
-    "subtitle": "Lamb mince and fresh herbs shaped around skewers, chilled and grilled over high heat.",
-    "image": "assets/seekh-kabab.webp",
-    "imageAlt": "Grilled seekh kabab skewers with onion and herbs",
-    "prep": "20 min + 1 hr chilling",
-    "cook": "15 min",
+    "seoTitle": "Seekh kabab (kebab) recipe",
+    "metaDescription": "Lamb mince and fresh herbs shaped around skewers, chilled and grilled over high heat.",
+    "category": "grill",
+    "blurb": "Lamb mince and fresh herbs shaped around skewers, chilled and grilled over high heat.",
+    "urdu": "Seekh kabab",
+    "product": {
+      "name": "Qeema Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/qeema-masala/"
+    },
+    "image": {
+      "src": "assets/seekh-kabab.webp",
+      "alt": "Grilled seekh kabab skewers with onion and herbs",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "waitMinutes": 60,
+    "waitNote": "chilling",
+    "cookDisplay": "15 min",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Intermediate",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "Milk if adding optional ghee",
     "ingredients": [
-      "500g lamb mince (not too lean — 15-20% fat ideal)",
-      "2 tbsp TAVAAZO Qeema Masala",
-      "1 tbsp ginger-garlic paste",
-      "1 small onion, very finely grated",
-      "2 green chillies, finely minced",
-      "Handful fresh coriander, finely chopped",
-      "½ tsp red chilli powder",
-      "Salt to taste"
+      {
+        "items": [
+          "500g lamb mince (not too lean — 15-20% fat ideal)",
+          "2 tbsp TAVAAZO Qeema Masala",
+          "1 tbsp ginger-garlic paste",
+          "1 small onion, very finely grated",
+          "2 green chillies, finely minced",
+          "Handful fresh coriander, finely chopped",
+          "½ tsp red chilli powder",
+          "Salt to taste"
+        ]
+      }
     ],
     "steps": [
       "Squeeze excess moisture from the grated onion. Mix it with the lamb, qeema masala, ginger-garlic paste, chillies, coriander and salt for 3–4 minutes, until the mixture holds together.",
       "Cover and refrigerate for at least 1 hour.",
       "Wet your hands and press about 80 g of the mixture firmly around each flat skewer.",
       "Grill over high heat for 12–15 minutes, turning every 3–4 minutes, until charred and cooked through."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "seekh kabab recipe",
+      "secondary": [
+        "seekh",
+        "kebab",
+        "skewers"
+      ],
+      "aliases": [
+        "Seekh kebab"
+      ]
+    },
+    "relatedSlugs": [
+      "chicken-tikka-boti",
+      "tandoori-chicken"
+    ],
+    "collections": [
+      "Eid"
+    ],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "beef-nihari": {
+    "slug": "beef-nihari",
     "title": "Beef nihari",
-    "category": "CURRIES & KARAHI",
-    "subtitle": "Slow-simmered beef shin in a velvety spiced gravy, finished with ginger and green chilli.",
-    "image": "assets/beef-nihari.webp",
-    "imageAlt": "Slow-cooked beef nihari in a spiced gravy",
-    "prep": "20 min",
-    "cook": "6–8 hrs",
+    "seoTitle": "Beef nihari recipe",
+    "metaDescription": "Slow-simmered beef shin in a velvety spiced gravy, finished with ginger and green chilli.",
+    "category": "curries",
+    "blurb": "Slow-simmered beef shin in a velvety spiced gravy, finished with ginger and green chilli.",
+    "urdu": "Gosht ki nihari",
+    "product": {
+      "name": "Nihari Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/nihari-masala/"
+    },
+    "image": {
+      "src": "assets/beef-nihari.webp",
+      "alt": "Slow-cooked beef nihari in a spiced gravy",
+      "width": 438,
+      "height": 438
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 480,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "6–8 hrs",
     "serves": "6",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Advanced",
+    "heat": "hot",
+    "dietTags": [],
+    "allergens": "Wheat; milk if using ghee",
     "ingredients": [
-      "1kg beef shin (nali gosht) or shank, bone-in",
-      "3 tbsp TAVAAZO Nihari Masala",
-      "4 tbsp oil or ghee",
-      "2 large onions, thinly sliced",
-      "1 tbsp ginger-garlic paste",
-      "1 tsp red chilli powder",
-      "½ tsp turmeric",
-      "Salt",
-      "1.5 litres water",
-      "3 tbsp whole wheat flour (atta), mixed with 4 tbsp water into a smooth slurry",
-      "Fresh ginger julienned",
-      "Lemon wedges",
-      "Fresh coriander",
-      "2-4 green chillies, slit",
-      "1 tsp TAVAAZO Nihari Masala for finishing"
+      {
+        "items": [
+          "1kg beef shin (nali gosht) or shank, bone-in",
+          "3 tbsp TAVAAZO Nihari Masala",
+          "4 tbsp oil or ghee",
+          "2 large onions, thinly sliced",
+          "1 tbsp ginger-garlic paste",
+          "1 tsp red chilli powder",
+          "½ tsp turmeric",
+          "Salt",
+          "1.5 litres water",
+          "3 tbsp whole wheat flour (atta), mixed with 4 tbsp water into a smooth slurry",
+          "Fresh ginger julienned",
+          "Lemon wedges",
+          "Fresh coriander",
+          "2-4 green chillies, slit",
+          "1 tsp TAVAAZO Nihari Masala for finishing"
+        ]
+      }
     ],
     "steps": [
       "Fry the sliced onions in the oil or ghee in a heavy pot until deep golden. Set half aside for the finish.",
@@ -506,30 +1088,71 @@
       "Pour in the water and bring to a boil. Reduce to a very low simmer, partly cover and cook for 5–6 hours, skimming occasionally, until the meat is very tender.",
       "Gradually whisk in the flour slurry. Simmer uncovered for about 20 minutes to thicken the gravy.",
       "Add the reserved onions, ginger, green chillies and remaining 1 tsp nihari masala. Adjust salt and serve with coriander and lemon."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "beef nihari recipe",
+      "secondary": [],
+      "aliases": [
+        "Gosht ki nihari"
+      ]
+    },
+    "relatedSlugs": [
+      "chicken-qorma",
+      "mutton-shahi-qorma",
+      "peshawari-karahi"
+    ],
+    "collections": [
+      "Eid"
+    ],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "classic-qeema": {
+    "slug": "classic-qeema",
     "title": "Classic qeema (keema)",
-    "category": "CURRIES & KARAHI",
-    "subtitle": "A Pakistani mince curry with browned onions, tomatoes and warming spices.",
-    "image": "assets/classic-qeema.webp",
-    "imageAlt": "Pakistani qeema with fresh coriander and green chillies",
-    "prep": "10 min",
-    "cook": "30 min",
+    "seoTitle": "Classic qeema (keema) recipe",
+    "metaDescription": "A Pakistani mince curry with browned onions, tomatoes and warming spices.",
+    "category": "curries",
+    "blurb": "A Pakistani mince curry with browned onions, tomatoes and warming spices.",
+    "urdu": "Gosht ka qeema",
+    "product": {
+      "name": "Qeema Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/qeema-masala/"
+    },
+    "image": {
+      "src": "assets/classic-qeema.webp",
+      "alt": "Pakistani qeema with fresh coriander and green chillies",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "30 min",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "No listed priority allergen in the fresh ingredients",
     "ingredients": [
-      "500g lamb or beef mince",
-      "2 medium onions, finely diced",
-      "2 tbsp TAVAAZO Qeema Masala",
-      "3 tbsp oil",
-      "1 tsp ginger-garlic paste",
-      "2 medium tomatoes, finely chopped",
-      "1 tsp red chilli powder",
-      "½ tsp turmeric",
-      "Salt to taste",
-      "Fresh coriander and green chillies to garnish"
+      {
+        "items": [
+          "500g lamb or beef mince",
+          "2 medium onions, finely diced",
+          "2 tbsp TAVAAZO Qeema Masala",
+          "3 tbsp oil",
+          "1 tsp ginger-garlic paste",
+          "2 medium tomatoes, finely chopped",
+          "1 tsp red chilli powder",
+          "½ tsp turmeric",
+          "Salt to taste",
+          "Fresh coriander and green chillies to garnish"
+        ]
+      }
     ],
     "steps": [
       "Heat the oil over medium-high heat and cook the onions until golden, about 12 minutes.",
@@ -538,30 +1161,76 @@
       "Add the mince and break it up as it cooks. Brown it over high heat for about 8 minutes, allowing excess liquid to evaporate.",
       "Add the tomatoes and cook for about 8 minutes, until soft and the mince is cooked through.",
       "Adjust the salt and garnish with coriander and green chillies."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "classic qeema (keema) recipe",
+      "secondary": [
+        "keema",
+        "kheema",
+        "mince"
+      ],
+      "aliases": [
+        "Classic keema",
+        "Gosht ka qeema"
+      ]
+    },
+    "relatedSlugs": [
+      "chicken-qorma",
+      "mutton-shahi-qorma",
+      "peshawari-karahi"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "aloo-chaat": {
+    "slug": "aloo-chaat",
     "title": "Aloo chaat",
-    "category": "SMALL PLATES",
-    "subtitle": "Crisp potatoes tossed in chaat masala and topped with chutneys, yoghurt and sev.",
-    "image": "assets/aloo-chaat.webp",
-    "imageAlt": "Crispy aloo chaat with chutneys, herbs and sev",
-    "prep": "15 min",
-    "cook": "20 min",
+    "seoTitle": "Aloo chaat recipe",
+    "metaDescription": "Crisp potatoes tossed in chaat masala and topped with chutneys, yoghurt and sev.",
+    "category": "small-plates",
+    "blurb": "Crisp potatoes tossed in chaat masala and topped with chutneys, yoghurt and sev.",
+    "urdu": "Aloo ki chaat",
+    "product": {
+      "name": "Chaat Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/chaat-masala/"
+    },
+    "image": {
+      "src": "assets/aloo-chaat.webp",
+      "alt": "Crispy aloo chaat with chutneys, herbs and sev",
+      "width": 438,
+      "height": 438
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "20 min",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [
+      "vegetarian"
+    ],
+    "allergens": "Milk",
     "ingredients": [
-      "4 medium potatoes, boiled and cubed",
-      "1½ tsp TAVAAZO Chaat Masala (plus more to taste)",
-      "3 tbsp oil for shallow frying",
-      "1 tsp red chilli powder",
-      "2 tbsp tamarind chutney",
-      "2 tbsp mint-coriander chutney",
-      "2 tbsp yoghurt, whisked",
-      "Sev (thin chickpea noodles) for garnish",
-      "Pomegranate seeds (optional)",
-      "Fresh coriander"
+      {
+        "items": [
+          "4 medium potatoes, boiled and cubed",
+          "1½ tsp TAVAAZO Chaat Masala (plus more to taste)",
+          "3 tbsp oil for shallow frying",
+          "1 tsp red chilli powder",
+          "2 tbsp tamarind chutney",
+          "2 tbsp mint-coriander chutney",
+          "2 tbsp yoghurt, whisked",
+          "Sev (thin chickpea noodles) for garnish",
+          "Pomegranate seeds (optional)",
+          "Fresh coriander"
+        ]
+      }
     ],
     "steps": [
       "Heat the oil in a pan over high heat. Fry the boiled potato cubes in one layer, turning to crisp all sides.",
@@ -569,33 +1238,76 @@
       "Plate the potatoes and drizzle with the tamarind and mint-coriander chutneys.",
       "Spoon over whisked yoghurt and top with sev, coriander and optional pomegranate.",
       "Finish with a little more chaat masala to taste and serve immediately."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "aloo chaat recipe",
+      "secondary": [],
+      "aliases": [
+        "Aloo ki chaat"
+      ]
+    },
+    "relatedSlugs": [
+      "chapli-kabab",
+      "tandoori-chicken-pizza",
+      "samosa-spring-rolls"
+    ],
+    "collections": [
+      "Ramadan"
+    ],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "masala-shakshuka": {
+    "slug": "masala-shakshuka",
     "title": "Masala shakshuka",
-    "category": "BRUNCH & DRINKS",
-    "subtitle": "Eggs set in a karahi-spiced tomato sauce with feta, coriander and green chilli.",
-    "image": "assets/masala-shakshuka.webp",
-    "imageAlt": "Shakshuka eggs in tomato sauce with herbs",
-    "prep": "10 min",
-    "cook": "25 min",
+    "seoTitle": "Masala shakshuka recipe",
+    "metaDescription": "Eggs set in a karahi-spiced tomato sauce with feta, coriander and green chilli.",
+    "category": "brunch-drinks",
+    "blurb": "Eggs set in a karahi-spiced tomato sauce with feta, coriander and green chilli.",
+    "urdu": "Masalay walay anday",
+    "product": {
+      "name": "Peshawari Karahi Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/peshawari-karahi-masala/"
+    },
+    "image": {
+      "src": "assets/masala-shakshuka.webp",
+      "alt": "Shakshuka eggs in tomato sauce with herbs",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "25 min",
     "serves": "4",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [
+      "vegetarian"
+    ],
+    "allergens": "Egg, milk and wheat when served with bread",
     "ingredients": [
-      "400g tinned crushed tomatoes",
-      "2 medium onions, finely diced",
-      "3 garlic cloves, minced",
-      "2 tbsp TAVAAZO Peshawari Karahi Masala",
-      "3 tbsp olive oil",
-      "1 tsp paprika",
-      "1 tsp cumin",
-      "Salt and black pepper",
-      "6 large free-range eggs",
-      "100g feta cheese, crumbled(choose vegetarian rennet)",
-      "Fresh coriander",
-      "Green chillies, sliced",
-      "Crusty bread to serve"
+      {
+        "items": [
+          "400g tinned crushed tomatoes",
+          "2 medium onions, finely diced",
+          "3 garlic cloves, minced",
+          "2 tbsp TAVAAZO Peshawari Karahi Masala",
+          "3 tbsp olive oil",
+          "1 tsp paprika",
+          "1 tsp cumin",
+          "Salt and black pepper",
+          "6 large free-range eggs",
+          "100g feta cheese, crumbled(choose vegetarian rennet)",
+          "Fresh coriander",
+          "Green chillies, sliced",
+          "Crusty bread to serve"
+        ]
+      }
     ],
     "steps": [
       "Soften the onions in olive oil in a wide pan for about 8 minutes. Add the garlic and cook for 1 more minute.",
@@ -605,32 +1317,72 @@
       "Cover and cook over medium-low heat for 6–8 minutes, until the whites are set. Cook longer for firm yolks.",
       "Top with crumbled feta, coriander and sliced chillies.",
       "Serve from the pan with crusty bread."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "masala shakshuka recipe",
+      "secondary": [
+        "shakshouka",
+        "eggs"
+      ],
+      "aliases": [
+        "Masalay walay anday"
+      ]
+    },
+    "relatedSlugs": [
+      "mango-lassi"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "tandoori-chicken-pizza": {
+    "slug": "tandoori-chicken-pizza",
     "title": "Tandoori chicken pizza",
-    "category": "SMALL PLATES",
-    "subtitle": "Charred tandoori chicken, mozzarella and red onion on a crisp base with mango chutney.",
-    "image": "assets/tandoori-chicken-pizza.webp",
-    "imageAlt": "Tandoori chicken pizza with red onion and mozzarella",
-    "prep": "20 min + 1 hr marinating",
-    "cook": "30 min",
+    "seoTitle": "Tandoori chicken pizza recipe",
+    "metaDescription": "Charred tandoori chicken, mozzarella and red onion on a crisp base with mango chutney.",
+    "category": "fusion",
+    "blurb": "Charred tandoori chicken, mozzarella and red onion on a crisp base with mango chutney.",
+    "urdu": "Tandoori murgh pizza",
+    "product": {
+      "name": "Tandoori / BBQ Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/tandoori-bbq-masala/"
+    },
+    "image": {
+      "src": "assets/tandoori-chicken-pizza.webp",
+      "alt": "Tandoori chicken pizza with red onion and mozzarella",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 30,
+    "waitMinutes": 60,
+    "waitNote": "marinating",
+    "cookDisplay": "30 min",
     "serves": "2 pizzas",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Intermediate",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "Milk and wheat",
     "ingredients": [
-      "400g boneless chicken thigh, cubed",
-      "2 tbsp TAVAAZO Tandoori / BBQ Masala",
-      "100g yoghurt",
-      "1 tbsp oil",
-      "Salt",
-      "2 pizza bases (store-bought or homemade)",
-      "200ml passata seasoned with garlic and oregano",
-      "200g mozzarella, shredded",
-      "½ red onion, thinly sliced",
-      "Green chillies, sliced",
-      "Fresh coriander after baking",
-      "2 tbsp mango chutney (drizzled at the end)"
+      {
+        "items": [
+          "400g boneless chicken thigh, cubed",
+          "2 tbsp TAVAAZO Tandoori / BBQ Masala",
+          "100g yoghurt",
+          "1 tbsp oil",
+          "Salt",
+          "2 pizza bases (store-bought or homemade)",
+          "200ml passata seasoned with garlic and oregano",
+          "200g mozzarella, shredded",
+          "½ red onion, thinly sliced",
+          "Green chillies, sliced",
+          "Fresh coriander after baking",
+          "2 tbsp mango chutney (drizzled at the end)"
+        ]
+      }
     ],
     "steps": [
       "Mix the chicken with tandoori masala, yoghurt, oil and salt. Cover and refrigerate for at least 1 hour.",
@@ -639,31 +1391,70 @@
       "Top with mozzarella, red onion, green chillies and the cooked tandoori chicken.",
       "Bake for 12–14 minutes, until the crust is golden and the cheese bubbles.",
       "Finish with fresh coriander and a drizzle of mango chutney."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "tandoori chicken pizza recipe",
+      "secondary": [],
+      "aliases": [
+        "Tandoori murgh pizza"
+      ]
+    },
+    "relatedSlugs": [
+      "chapli-kabab",
+      "aloo-chaat",
+      "samosa-spring-rolls"
+    ],
+    "collections": [],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "samosa-spring-rolls": {
+    "slug": "samosa-spring-rolls",
     "title": "Samosa spring rolls",
-    "category": "SMALL PLATES",
-    "subtitle": "Crisp spring-roll wrappers filled with spiced mince, potato and fresh coriander.",
-    "image": "assets/samosa-spring-rolls.webp",
-    "imageAlt": "Golden spring rolls with a spiced mince and potato filling",
-    "prep": "30 min",
-    "cook": "20 min",
+    "seoTitle": "Samosa spring rolls recipe",
+    "metaDescription": "Crisp spring-roll wrappers filled with spiced mince, potato and fresh coriander.",
+    "category": "fusion",
+    "blurb": "Crisp spring-roll wrappers filled with spiced mince, potato and fresh coriander.",
+    "urdu": "Samosa rolls",
+    "product": {
+      "name": "Qeema Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/qeema-masala/"
+    },
+    "image": {
+      "src": "assets/samosa-spring-rolls.webp",
+      "alt": "Golden spring rolls with a spiced mince and potato filling",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 30,
+    "cookMinutes": 20,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "20 min",
     "serves": "20 rolls",
-    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk",
-    "sourceLabel": "Open the TAVAAZO cookbook",
+    "difficulty": "Intermediate",
+    "heat": "medium",
+    "dietTags": [],
+    "allergens": "Wheat in the wrapper and sealing paste",
     "ingredients": [
-      "300g lamb or beef mince",
-      "2 medium potatoes, boiled and mashed",
-      "1½ tbsp TAVAAZO Qeema Masala",
-      "1 small onion, finely diced",
-      "2 green chillies, minced",
-      "Handful fresh coriander",
-      "Salt",
-      "1 tsp oil",
-      "20 spring roll wrappers (from Asian grocery)",
-      "Oil for deep frying",
-      "Flour-water paste for sealing"
+      {
+        "items": [
+          "300g lamb or beef mince",
+          "2 medium potatoes, boiled and mashed",
+          "1½ tbsp TAVAAZO Qeema Masala",
+          "1 small onion, finely diced",
+          "2 green chillies, minced",
+          "Handful fresh coriander",
+          "Salt",
+          "1 tsp oil",
+          "20 spring roll wrappers (from Asian grocery)",
+          "Oil for deep frying",
+          "Flour-water paste for sealing"
+        ]
+      }
     ],
     "steps": [
       "Cook the mince and onion in 1 tsp oil. Stir in the qeema masala and cook until the mince is cooked through.",
@@ -671,111 +1462,317 @@
       "Place about 2 tbsp of filling on a wrapper. Fold and roll firmly, sealing the edge with flour-water paste. Repeat.",
       "Fry the rolls in batches at 175°C for 4–5 minutes until golden and crisp.",
       "Drain and serve hot, with mint chutney if you like."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "samosa spring rolls recipe",
+      "secondary": [],
+      "aliases": [
+        "Samosa rolls"
+      ]
+    },
+    "relatedSlugs": [
+      "chapli-kabab",
+      "aloo-chaat",
+      "tandoori-chicken-pizza"
+    ],
+    "collections": [
+      "Ramadan"
+    ],
+    "source": "https://docs.google.com/document/d/1xfDGGlXY0vEUgGMZFpxPxPghYnburpzwJrlqSqmqF2w/edit?usp=drivesdk"
   },
   "vegetable-pakora": {
+    "slug": "vegetable-pakora",
     "title": "Vegetable pakora",
-    "subtitle": "Crisp onion, potato and spinach fritters with TAVAAZO Pakora Mix.",
-    "image": "assets/vegetable-pakora.webp",
-    "imageAlt": "Golden vegetable pakoras with mint chutney",
-    "prep": "10 min",
-    "cook": "15 min",
+    "seoTitle": "Vegetable pakora recipe",
+    "metaDescription": "Crisp onion, potato and spinach fritters with TAVAAZO Pakora Mix.",
+    "category": "small-plates",
+    "blurb": "Crisp onion, potato and spinach fritters with TAVAAZO Pakora Mix.",
+    "urdu": "Sabzi ke pakoray",
+    "product": {
+      "name": "Pakora Mix",
+      "storeUrl": "https://www.mjagrogroup.com/products/pakora-mix/"
+    },
+    "image": {
+      "src": "assets/vegetable-pakora.webp",
+      "alt": "Golden vegetable pakoras with mint chutney",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "15 min",
     "serves": "4",
+    "difficulty": "Intermediate",
+    "heat": "medium",
+    "dietTags": [
+      "vegetarian"
+    ],
+    "allergens": "Check the pakora mix and serving chutney labels",
     "ingredients": [
-      "100 g TAVAAZO Pakora Mix",
-      "120 ml cold water, approximately",
-      "1 medium onion, thinly sliced",
-      "1 medium potato, cut into thin matchsticks",
-      "40 g spinach, chopped",
-      "Neutral oil for deep frying",
-      "Mint chutney to serve"
+      {
+        "items": [
+          "100 g TAVAAZO Pakora Mix",
+          "120 ml cold water, approximately",
+          "1 medium onion, thinly sliced",
+          "1 medium potato, cut into thin matchsticks",
+          "40 g spinach, chopped",
+          "Neutral oil for deep frying",
+          "Mint chutney to serve"
+        ]
+      }
     ],
     "steps": [
       "Whisk the pakora mix with the water, adding it gradually, until the batter is thick enough to coat the vegetables. Follow the pack directions if its suggested ratio differs.",
       "Stir the onion, potato and spinach through the batter. Heat oil to 175°C in a deep, heavy pan, filling it no more than a third full.",
       "Carefully lower spoonfuls into the oil. Fry in small batches for 4–5 minutes per batch, turning as needed, until crisp and cooked through.",
       "Lift onto a rack to drain and serve hot with mint chutney."
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "vegetable pakora recipe",
+      "secondary": [
+        "pakodas",
+        "fritters",
+        "bhaji"
+      ],
+      "aliases": [
+        "Sabzi ke pakoray"
+      ]
+    },
+    "relatedSlugs": [
+      "chapli-kabab",
+      "aloo-chaat",
+      "tandoori-chicken-pizza"
+    ],
+    "collections": [
+      "Ramadan"
     ]
   },
   "aloo-gobi": {
+    "slug": "aloo-gobi",
     "title": "Aloo gobi",
-    "subtitle": "Golden potatoes and cauliflower tossed with TAVAAZO Sabzi & Bhaji Masala.",
-    "image": "assets/aloo-gobi.webp",
-    "imageAlt": "Golden cauliflower and potato aloo gobi with coriander",
-    "prep": "15 min",
-    "cook": "25 min",
+    "seoTitle": "Aloo gobi recipe",
+    "metaDescription": "Golden potatoes and cauliflower tossed with TAVAAZO Sabzi & Bhaji Masala.",
+    "category": "vegetarian",
+    "blurb": "Golden potatoes and cauliflower tossed with TAVAAZO Sabzi & Bhaji Masala.",
+    "urdu": "Aloo gobi",
+    "product": {
+      "name": "Sabzi & Bhaji Masala",
+      "storeUrl": "https://www.mjagrogroup.com/products/sabzi-bhaji-masala/"
+    },
+    "image": {
+      "src": "assets/aloo-gobi.webp",
+      "alt": "Golden cauliflower and potato aloo gobi with coriander",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "25 min",
     "serves": "4",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [
+      "vegetarian"
+    ],
+    "allergens": "No listed priority allergen in the fresh ingredients",
     "ingredients": [
-      "450 g cauliflower florets",
-      "350 g potatoes, diced",
-      "1 onion, sliced",
-      "1 tomato, chopped",
-      "2 tbsp oil",
-      "2 tsp TAVAAZO Sabzi & Bhaji Masala",
-      "60 ml water",
-      "Salt to taste",
-      "Fresh coriander to serve"
+      {
+        "items": [
+          "450 g cauliflower florets",
+          "350 g potatoes, diced",
+          "1 onion, sliced",
+          "1 tomato, chopped",
+          "2 tbsp oil",
+          "2 tsp TAVAAZO Sabzi & Bhaji Masala",
+          "60 ml water",
+          "Salt to taste",
+          "Fresh coriander to serve"
+        ]
+      }
     ],
     "steps": [
       "Warm the oil in a wide pan and soften the onion for 5 minutes. Add the tomato and masala and fry for 2 minutes.",
       "Add the potatoes and water. Cover and simmer for 8 minutes.",
       "Add the cauliflower, stir gently and cover for 8–10 minutes, until the vegetables are tender but retain their shape.",
       "Uncover and let any remaining water evaporate. Season to taste and finish with coriander."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "aloo gobi recipe",
+      "secondary": [
+        "cauliflower",
+        "potato",
+        "sabzi"
+      ],
+      "aliases": []
+    },
+    "relatedSlugs": [
+      "chana-masala",
+      "dal-tadka"
+    ],
+    "collections": []
   },
   "chana-masala": {
+    "slug": "chana-masala",
     "title": "Chana masala",
-    "subtitle": "Chickpeas in a tomato and cumin gravy made with TAVAAZO Ginger Garlic Paste.",
-    "image": "assets/chana-masala.webp",
-    "imageAlt": "Chickpeas in spiced tomato gravy with coriander and lemon",
-    "prep": "10 min",
-    "cook": "20 min",
+    "seoTitle": "Chana masala recipe",
+    "metaDescription": "Chickpeas in a tomato and cumin gravy made with TAVAAZO Ginger Garlic Paste.",
+    "category": "vegetarian",
+    "blurb": "Chickpeas in a tomato and cumin gravy made with TAVAAZO Ginger Garlic Paste.",
+    "urdu": "Masalay walay chanay",
+    "product": {
+      "name": "Ginger Garlic Paste",
+      "storeUrl": "https://www.mjagrogroup.com/products/ginger-garlic-paste/"
+    },
+    "image": {
+      "src": "assets/chana-masala.webp",
+      "alt": "Chickpeas in spiced tomato gravy with coriander and lemon",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "20 min",
     "serves": "4",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [
+      "vegetarian"
+    ],
+    "allergens": "No listed priority allergen in the fresh ingredients",
     "ingredients": [
-      "480 g drained cooked chickpeas",
-      "400 g chopped tomatoes",
-      "1 onion, finely chopped",
-      "1 tbsp TAVAAZO Ginger Garlic Paste",
-      "2 tbsp oil",
-      "1 tsp ground cumin",
-      "2 tsp ground coriander",
-      "½ tsp ground turmeric",
-      "½ tsp chilli powder",
-      "120 ml water",
-      "Salt to taste",
-      "Lemon and fresh coriander to serve"
+      {
+        "items": [
+          "480 g drained cooked chickpeas",
+          "400 g chopped tomatoes",
+          "1 onion, finely chopped",
+          "1 tbsp TAVAAZO Ginger Garlic Paste",
+          "2 tbsp oil",
+          "1 tsp ground cumin",
+          "2 tsp ground coriander",
+          "½ tsp ground turmeric",
+          "½ tsp chilli powder",
+          "120 ml water",
+          "Salt to taste",
+          "Lemon and fresh coriander to serve"
+        ]
+      }
     ],
     "steps": [
       "Heat the oil and soften the onion for 5 minutes. Stir in the ginger garlic paste and spices and cook for 1 minute.",
       "Add the tomatoes and simmer for 5 minutes, stirring occasionally.",
       "Add the chickpeas and water and simmer for 9 minutes. Mash a spoonful of chickpeas in the pan if you prefer a thicker gravy.",
       "Season to taste and finish with lemon and coriander."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "chana masala recipe",
+      "secondary": [
+        "chickpea",
+        "chole",
+        "curry"
+      ],
+      "aliases": [
+        "Masalay walay chanay"
+      ]
+    },
+    "relatedSlugs": [
+      "aloo-gobi",
+      "dal-tadka"
+    ],
+    "collections": []
   },
   "dal-tadka": {
+    "slug": "dal-tadka",
     "title": "Dal tadka",
-    "subtitle": "Soft split lentils finished with sizzling cumin and TAVAAZO Ginger Garlic Paste.",
-    "image": "assets/dal-tadka.webp",
-    "imageAlt": "Yellow split lentil dal with cumin and dried chilli tempering",
-    "prep": "10 min",
-    "cook": "30 min",
+    "seoTitle": "Dal tadka recipe",
+    "metaDescription": "Soft split lentils finished with sizzling cumin and TAVAAZO Ginger Garlic Paste.",
+    "category": "vegetarian",
+    "blurb": "Soft split lentils finished with sizzling cumin and TAVAAZO Ginger Garlic Paste.",
+    "urdu": "Tarkay wali daal",
+    "product": {
+      "name": "Ginger Garlic Paste",
+      "storeUrl": "https://www.mjagrogroup.com/products/ginger-garlic-paste/"
+    },
+    "image": {
+      "src": "assets/dal-tadka.webp",
+      "alt": "Yellow split lentil dal with cumin and dried chilli tempering",
+      "width": 619,
+      "height": 619
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "waitMinutes": 0,
+    "waitNote": null,
+    "cookDisplay": "30 min",
     "serves": "4",
+    "difficulty": "Easy",
+    "heat": "medium",
+    "dietTags": [
+      "vegetarian"
+    ],
+    "allergens": "Milk if using ghee",
     "ingredients": [
-      "200 g split red lentils, rinsed",
-      "600 ml water",
-      "½ tsp ground turmeric",
-      "1½ tbsp TAVAAZO Ginger Garlic Paste",
-      "2 tbsp oil or ghee",
-      "1 tsp cumin seeds",
-      "2 dried red chillies",
-      "Salt to taste",
-      "Fresh coriander to serve"
+      {
+        "items": [
+          "200 g split red lentils, rinsed",
+          "600 ml water",
+          "½ tsp ground turmeric",
+          "1½ tbsp TAVAAZO Ginger Garlic Paste",
+          "2 tbsp oil or ghee",
+          "1 tsp cumin seeds",
+          "2 dried red chillies",
+          "Salt to taste",
+          "Fresh coriander to serve"
+        ]
+      }
     ],
     "steps": [
       "Put the lentils, water and turmeric in a pan. Bring to a simmer, then cook for 20–25 minutes, stirring occasionally, until soft.",
       "Whisk lightly and add salt to taste. Loosen with a little hot water if needed.",
       "In a small pan, heat the oil or ghee. Add the cumin and dried chillies, then stir in the ginger garlic paste and cook for 1 minute, taking care as the paste can splutter.",
       "Pour the tempering onto the lentils. Stir once and serve with coriander."
-    ]
+    ],
+    "tip": null,
+    "chefNote": null,
+    "serving": null,
+    "makeAhead": null,
+    "keywords": {
+      "primary": "dal tadka recipe",
+      "secondary": [
+        "daal",
+        "dhal",
+        "lentils",
+        "tarka"
+      ],
+      "aliases": [
+        "Tarkay wali daal"
+      ]
+    },
+    "relatedSlugs": [
+      "aloo-gobi",
+      "chana-masala"
+    ],
+    "collections": []
   }
 }

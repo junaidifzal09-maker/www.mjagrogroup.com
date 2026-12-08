@@ -442,3 +442,44 @@
   padding: 3px 5px;
   justify-self: start;
 }
+
+/* Full-size targets for the primary navigation, recipe controls and cook-along. */
+.site-header .header-cta,
+.primary-nav a,
+.hero-actions a,
+.recipe-tools :is(button, input, select),
+.recipe-options :is(label, select, input[type="number"]),
+.recipe-results button,
+.recipe-card .recipe-footer a,
+.recipe-actions :is(a, button),
+.recipe-language select,
+.trade-form :is(input, button),
+.dialog-shell :is(button, input[type="number"], select, summary),
+.ingredients-panel label {
+  min-height: 44px;
+}
+.site-header .header-cta,
+.primary-nav a,
+.hero-actions a,
+.recipe-card .recipe-footer a,
+.recipe-actions a {
+  display: inline-flex;
+  align-items: center;
+}
+.recipe-options label,
+.ingredients-panel label {
+  align-items: center;
+}
+.ingredients-panel summary {
+  align-items: center;
+}
+.dialog-close,
+.menu-toggle {
+  min-width: 44px;
+}
+
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
